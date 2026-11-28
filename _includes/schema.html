@@ -192,6 +192,29 @@
 }
 </script>
 {% endif %}
+{% if page.ref == 'about' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "url": "{{ site.url }}{{ page.url }}",
+  "inLanguage": "{{ L }}",
+  "name": {{ page.title | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://dgpglobalgroup.com/#founder",
+    "name": "Paúl Andrés Espina",
+    "alternateName": "Andrés Espina",
+    "jobTitle": "Founder & CEO",
+    "description": {% if L == 'en' %}"Founder of DGP Global Group. Former computer engineering student who moved into marketing and sales and now designs and develops websites and custom software for small businesses."{% else %}"Fundador de DGP Global Group. Exestudiante de ingeniería informática que pasó al marketing y las ventas y hoy diseña y desarrolla páginas web y software a medida para negocios."{% endif %},
+    "knowsAbout": ["Web design", "Web development", "Custom software", "CRM", "Digital marketing", "Sales", "Local SEO"],
+    "knowsLanguage": ["es", "en"],
+    "url": "{{ site.url }}{{ page.url }}",
+    "worksFor": {"@type": "Organization", "@id": "https://dgpglobalgroup.com/#business", "name": "DGP Global Group", "url": "https://dgpglobalgroup.com"}
+  }
+}
+</script>
+{% endif %}
 {% if page.layout == 'article' %}
 <script type="application/ld+json">
 {

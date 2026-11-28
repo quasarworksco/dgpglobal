@@ -1,0 +1,46 @@
+{% include page-hero.html %}
+
+<!-- HISTORIA -->
+<div class="section" id="historia">
+  <div class="ind-split">
+    <div class="reveal">
+      <div class="about-mono" aria-hidden="true">AE</div>
+      <div class="sec-eyebrow">{% if page.lang == 'en' %}The story{% else %}La historia{% endif %}</div>
+      <h2 class="sec-title">{% if page.lang == 'en' %}FROM ENGINEERING <span class="accent">TO YOUR WEBSITE</span>{% else %}DE LA INGENIERÍA <span class="accent">A TU PÁGINA WEB</span>{% endif %}</h2>
+      <p class="about-sign">Paúl Andrés Espina<br><span>{% if page.lang == 'en' %}Founder of DGP Global Group · goes by Andrés{% else %}Fundador de DGP Global Group · le dicen Andrés{% endif %}</span></p>
+    </div>
+    <div class="reveal city-local" style="transition-delay:.08s">
+      {% if page.lang == 'en' %}
+      <p>My name is Paúl Andrés Espina, but everyone calls me Andrés. I was studying computer engineering when the pandemic hit, and like many people I had to change plans. I left my studies and threw myself into what I could learn and practice right away: marketing and sales.</p>
+      <p>I tried a lot of things. I sold through online forums and chats, took every course I could find, and learned by doing, with real clients and real results. Along the way I noticed something that kept repeating: businesses that had a good website sold more and won trust faster. That's where I found my place.</p>
+      <p>I went all in on website design and development, and later on custom software: dashboards, CRMs and systems that save business owners time. My engineering background gave me the technical foundation; marketing and sales taught me that a website is only worth it if it brings in customers.</p>
+      <p>That's how DGP Global Group works today: fast websites that are easy to use and built to sell, in English and Spanish, with a one-time payment and no surprises. Each project gets direct, personal attention, because I know what it means to start a business and need it to work.</p>
+      {% else %}
+      <p>Me llamo Paúl Andrés Espina, pero todos me dicen Andrés. Estudiaba ingeniería informática cuando llegó la pandemia y, como a mucha gente, me tocó cambiar de planes. Dejé los estudios y me dediqué de lleno a lo que podía aprender y practicar de inmediato: el marketing y las ventas.</p>
+      <p>Probé muchas cosas. Vendí por foros y chats, hice todos los cursos que pude y aprendí haciendo, con clientes y resultados reales. En el camino me di cuenta de algo que se repetía: los negocios que tenían una buena página web vendían más y generaban confianza más rápido. Ahí encontré mi lugar.</p>
+      <p>Me dediqué por completo al diseño y desarrollo de sitios web, y después al software a medida: paneles, CRM y sistemas que le ahorran tiempo al dueño de negocio. La base de ingeniería me dio lo técnico; el marketing y las ventas me enseñaron que una página solo vale la pena si trae clientes.</p>
+      <p>Así trabajamos hoy en DGP Global Group: páginas rápidas, fáciles de usar y pensadas para vender, en español y en inglés, con pago único y sin sorpresas. Cada proyecto tiene atención directa y personal, porque sé lo que significa empezar un negocio y necesitar que funcione.</p>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+<!-- CÓMO TRABAJAMOS -->
+<div class="section" style="padding-top:0">
+  <div class="reveal">
+    <div class="sec-eyebrow">{% if page.lang == 'en' %}What we believe{% else %}En qué creemos{% endif %}</div>
+    <h2 class="sec-title">{% if page.lang == 'en' %}HOW WE <span class="accent">WORK</span>{% else %}CÓMO <span class="accent">TRABAJAMOS</span>{% endif %}</h2>
+  </div>
+  <div class="feat-grid">
+    <div class="feat-card reveal"><div class="feat-card-icon"><i class="fa-solid fa-bullseye"></i></div><h3 class="feat-card-title">{% if page.lang == 'en' %}WEBSITES THAT SELL{% else %}PÁGINAS QUE VENDEN{% endif %}</h3><p class="feat-card-desc">{% if page.lang == 'en' %}Every decision is about one thing: that customers find you and contact you.{% else %}Cada decisión apunta a lo mismo: que el cliente te encuentre y te escriba.{% endif %}</p></div>
+    <div class="feat-card reveal" style="transition-delay:.06s"><div class="feat-card-icon"><i class="fa-solid fa-language"></i></div><h3 class="feat-card-title">{% if page.lang == 'en' %}TRULY BILINGUAL{% else %}BILINGÜES DE VERDAD{% endif %}</h3><p class="feat-card-desc">{% if page.lang == 'en' %}We speak your language and your customers' language, in English and Spanish.{% else %}Hablamos tu idioma y el de tus clientes, en español y en inglés.{% endif %}</p></div>
+    <div class="feat-card reveal" style="transition-delay:.12s"><div class="feat-card-icon"><i class="fa-solid fa-receipt"></i></div><h3 class="feat-card-title">{% if page.lang == 'en' %}CLEAR PRICES{% else %}PRECIOS CLAROS{% endif %}</h3><p class="feat-card-desc">{% if page.lang == 'en' %}One-time payment, published prices and no fine print.{% else %}Pago único, precios publicados y sin letras pequeñas.{% endif %}</p></div>
+    <div class="feat-card reveal" style="transition-delay:.18s"><div class="feat-card-icon"><i class="fa-solid fa-handshake"></i></div><h3 class="feat-card-title">{% if page.lang == 'en' %}DIRECT ATTENTION{% else %}TRATO DIRECTO{% endif %}</h3><p class="feat-card-desc">{% if page.lang == 'en' %}You talk to the person building your website, not to a call center.{% else %}Hablas con quien hace tu página, no con un centro de llamadas.{% endif %}</p></div>
+  </div>
+</div>
+
+{% include google-reviews.html %}
+
+{% include faq.html %}
+
+{% include contact-section.html %}

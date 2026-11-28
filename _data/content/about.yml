@@ -1,0 +1,28 @@
+crumb_es: Sobre nosotros
+crumb_en: About us
+hero:
+  bg_word: ANDRÉS
+  cta: {href: "#historia", icon: "fa-solid fa-book-open", es: "CONOCE LA HISTORIA", en: "READ THE STORY"}
+  eyebrow_es: Sobre nosotros
+  eyebrow_en: About us
+  title_es: 'DETRÁS DE<span class="accent">DGP GLOBAL GROUP</span>'
+  title_en: 'THE PERSON BEHIND<span class="accent">DGP GLOBAL GROUP</span>'
+  sub_es: "Soy Andrés, fundador de DGP Global Group. Hago páginas web y sistemas a medida para negocios latinos y americanos en Florida, Texas y todo Estados Unidos, en español y en inglés."
+  sub_en: "I'm Andrés, founder of DGP Global Group. I build websites and custom systems for Latino and American businesses in Florida, Texas and across the US, in English and Spanish."
+  chips:
+    - {icon: "fa-solid fa-code", es: "Diseño y desarrollo", en: "Design & development"}
+    - {icon: "fa-solid fa-language", es: "Español e inglés", en: "Spanish & English"}
+    - {icon: "fa-solid fa-bolt", es: "Entrega desde 24h", en: "Delivery from 24h"}
+faq:
+  - q_es: "¿Quién va a hacer mi página web?"
+    a_es: "Andrés dirige cada proyecto de principio a fin: entiende tu negocio, diseña la página y se asegura de que quede lista para recibir clientes. Para trámites especializados, como el registro de empresas, trabajamos con aliados especializados."
+    q_en: "Who will build my website?"
+    a_en: "Andrés leads every project from start to finish: he gets to know your business, designs the site and makes sure it is ready to bring in customers. For specialized services such as business registration, we work with specialized partners."
+  - q_es: "¿Dónde están ubicados?"
+    a_es: "Trabajamos 100% en línea desde Florida. Nos reunimos por videollamada, llamada o WhatsApp y entregamos todo a distancia, a negocios de cualquier estado."
+    q_en: "Where are you located?"
+    a_en: "We work 100% online from Florida. We meet by video call, phone or WhatsApp and deliver everything remotely, to businesses in any state."
+  - q_es: "¿Puedo hablar directamente con Andrés?"
+    a_es: "Sí. Escríbenos por WhatsApp al +1 (239) 823-1738 o llámanos al +1 (945) 302-2923 y hablas directamente con él."
+    q_en: "Can I talk to Andrés directly?"
+    a_en: "Yes. Message us on WhatsApp at +1 (239) 823-1738 or call +1 (945) 302-2923 and you'll talk to him directly."

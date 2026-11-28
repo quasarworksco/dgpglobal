@@ -17,7 +17,7 @@ layout: default
       <div class="article-meta">
         <span><i class="fa-solid fa-calendar-check"></i> {% if L == 'en' %}{{ page.date | date: "%B %-d, %Y" }}{% else %}{{ page.date | date: "%d/%m/%Y" }}{% endif %}</span>
         <span><i class="fa-solid fa-clock"></i> {{ content | number_of_words | divided_by: 200 | plus: 1 }} min</span>
-        <span><i class="fa-solid fa-user-tie"></i> {% if L == 'en' %}By{% else %}Por{% endif %} Paúl Andrés Espina · {% if L == 'en' %}Founder, DGP Global Group{% else %}Fundador de DGP Global Group{% endif %}</span>
+        <span><i class="fa-solid fa-user-tie"></i> {% if L == 'en' %}By{% else %}Por{% endif %} <a href="{{ site.data.routes.about[L] }}" style="color:inherit">Paúl Andrés Espina</a> · {% if L == 'en' %}Founder, DGP Global Group{% else %}Fundador de DGP Global Group{% endif %}</span>
       </div>
     </div>
   </header>

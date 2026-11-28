@@ -5,6 +5,7 @@ packages:  {es: "/paquetes/",         en: "/en/packages/"}
 systems:   {es: "/sistemas/",         en: "/en/custom-systems/"}
 crm:       {es: "/sistemas/crm/",     en: "/en/custom-systems/crm/"}
 portfolio: {es: "/portafolio/",       en: "/en/portfolio/"}
+about:     {es: "/sobre-nosotros/",   en: "/en/about/"}
 audit:     {es: "/auditoria-gratis/", en: "/en/free-audit/"}
 partners:  {es: "/aliados/",          en: "/en/partners/"}
 llc:       {es: "/registro-de-empresas/", en: "/en/business-registration/"}
