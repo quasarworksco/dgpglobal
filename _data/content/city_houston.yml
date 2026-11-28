@@ -35,6 +35,14 @@ faq:
   a_es: Sí. Todas nuestras páginas pueden ser bilingües, para que te encuentren clientes latinos y americanos.
   q_en: Can my website be in English and Spanish?
   a_en: Yes. All our websites can be bilingual, so both Latino and American customers can find you.
+- q_es: Mi empresa da servicios a la industria petrolera. ¿Pueden hacer una página para eso?
+  a_es: Sí. Podemos presentar tus servicios técnicos, certificaciones y equipo de forma clara, con un formulario para que otras empresas te pidan cotización.
+  q_en: My company serves the oil and gas industry. Can you build a site for that?
+  a_en: Yes. We can present your technical services, certifications and equipment clearly, with a form so other companies can request a quote.
+- q_es: ¿Trabajan en el horario de Texas?
+  a_es: Sí. Florida está una hora por delante de Houston, así que coordinamos las llamadas en un horario cómodo para ti.
+  q_en: Do you work on Texas time?
+  a_en: Yes. Florida is one hour ahead of Houston, so we schedule calls at a time that is convenient for you.
 projects:
 - tecmeca
 - casanova-car-care
@@ -72,3 +80,16 @@ en:
   - icon: fa-solid fa-location-dot
     title: THE WHOLE AREA
     desc: Katy, Sugar Land, Pearland, Spring… We show your service areas so Google shows you to nearby searchers.
+local:
+  es:
+    title: 'Houston: energía, puerto y barrios latinos'
+    paras:
+    - Houston es una ciudad enorme y muy repartida. La industria del petróleo y el gas, con el Energy Corridor al oeste y las refinerías hacia el canal de navegación, mueve a cientos de empresas pequeñas de mantenimiento, soldadura, transporte, inspección y suministros. El puerto y la red de autopistas sostienen almacenes y compañías de camiones, y el Texas Medical Center atrae a pacientes y trabajadores de salud que necesitan vivienda, comida y servicios cerca.
+    - En barrios como Gulfton, Magnolia Park, el East End, Pasadena o Alief viven muchas familias mexicanas, centroamericanas y venezolanas, y abundan las taquerías, panaderías, talleres mecánicos, tiendas de llantas y servicios de impuestos. En los suburbios, de Katy a Cypress y de Pearland a Spring, la demanda es de techos, aire acondicionado, jardinería y limpieza, sobre todo tras las lluvias fuertes y las tormentas que golpean la costa del golfo. El cliente de Houston busca cerca de casa, compara rápido y, muchas veces, prefiere que le hablen en español aunque busque en inglés. Y como la ciudad es tan grande, dejar claro en qué zonas trabajas evita llamadas que no llevan a nada.
+    - 'Trabajamos desde Florida con negocios de Texas sin problema: el proceso es en línea de principio a fin. Hablamos por videollamada o WhatsApp, recogemos tu información y en 24 horas tienes tu página lista para revisar, escrita en los dos idiomas por personas. Pagas una sola vez.'
+  en:
+    title: 'Houston: energy, the port and Latino neighborhoods'
+    paras:
+    - Houston is a huge, spread-out city. The oil and gas industry, with the Energy Corridor out west and the refineries along the Ship Channel, keeps hundreds of small companies busy in maintenance, welding, hauling, inspection and supply. The port and the freeway network support warehouses and trucking companies, and the Texas Medical Center draws patients and healthcare workers who need housing, food and services nearby.
+    - Neighborhoods like Gulfton, Magnolia Park, the East End, Pasadena and Alief are home to many Mexican, Central American and Venezuelan families, with plenty of taquerías, bakeries, mechanic shops, tire shops and tax services. In the suburbs, from Katy to Cypress and Pearland to Spring, the demand is for roofing, A/C, landscaping and cleaning, especially after heavy rain and the storms that hit the Gulf Coast. Houston customers search close to home, compare quickly and often prefer to be spoken to in Spanish even when they search in English. And because the city is so big, spelling out which areas you cover saves both you and the customer from calls that go nowhere.
+    - 'We work from Florida with Texas businesses without any trouble: the process is online from start to finish. We talk by video call or WhatsApp, collect your information and in 24 hours your site is ready to review, written in both languages by people. You pay only once.'

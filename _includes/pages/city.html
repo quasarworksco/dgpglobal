@@ -18,6 +18,21 @@
   </div>
 </div>
 
+{% if d.local %}{% assign lc = d.local[page.lang] %}
+<!-- LO LOCAL -->
+<div class="section" style="padding-top:0">
+  <div class="ind-split">
+    <div class="reveal">
+      <div class="sec-eyebrow">{% if page.lang == 'en' %}Local market{% else %}Mercado local{% endif %}</div>
+      <h2 class="sec-title">{{ lc.title }}</h2>
+    </div>
+    <div class="reveal city-local" style="transition-delay:.08s">
+      {% for para in lc.paras %}<p>{{ para }}</p>{% endfor %}
+    </div>
+  </div>
+</div>
+{% endif %}
+
 <!-- ZONAS -->
 <div class="section" style="padding-top:0">
   <div class="city-areas reveal">

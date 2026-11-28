@@ -35,6 +35,14 @@ faq:
   a_es: 'Trabajamos 100% en línea desde Florida: nos reunimos por videollamada o WhatsApp y te entregamos todo a distancia.'
   q_en: Can we meet in person?
   a_en: 'We work 100% online from Florida: we meet by video call or WhatsApp and deliver everything remotely.'
+- q_es: Ofrezco cuidado de casas cuando los dueños no están. ¿Cómo lo presentamos?
+  a_es: Con una sección que explique qué revisas, cada cuánto y cómo informas al dueño, más un formulario para contratar el servicio por temporada.
+  q_en: I offer home watch services while owners are away. How do we present that?
+  a_en: With a section explaining what you check, how often and how you report to the owner, plus a form to sign up for the service by season.
+- q_es: Mi marca ya tiene logo y colores. ¿Los respetan?
+  a_es: Sí. Usamos tu logo, tus colores y tus fotos para que la página se vea coherente con el resto de tu marca.
+  q_en: My brand already has a logo and colors. Will you follow them?
+  a_en: Yes. We use your logo, colors and photos so the site looks consistent with the rest of your brand.
 projects:
 - caibo-construction
 - pina-water-system
@@ -71,3 +79,16 @@ en:
   - icon: fa-solid fa-mobile-screen
     title: PERFECT ON MOBILE
     desc: Most of your customers will find you on their phone. Your site will look flawless there.
+local:
+  es:
+    title: Naples, un mercado de detalles
+    paras:
+    - 'En Naples, los negocios pequeños se mueven alrededor de la Quinta Avenida Sur, Third Street South, el muelle y los clubes de golf y de playa. Hay boutiques, galerías, restaurantes de cocina cuidada, spas, clínicas estéticas y oficinas de bienes raíces y de administración de patrimonio. Fuera del centro, en Golden Gate, East Naples o hacia Immokalee, trabaja buena parte de la gente que mantiene la ciudad: jardineros, limpiadoras, técnicos de piscinas, pintores y contratistas.'
+    - 'El ritmo del año lo marca la temporada. De finales de otoño a la primavera llegan los residentes de invierno, muchos del Medio Oeste y del noreste, y la demanda sube de golpe: reservas en restaurantes, mantenimiento de casas, servicios de conserjería y cuidado de propiedades. Cuando se van, muchos dueños siguen necesitando a alguien que revise su casa, sobre todo en temporada de huracanes. Ese cliente compara con calma y se fija en los detalles: fotos buenas, textos bien escritos, precios claros o una forma fácil de pedir una cita. Una página descuidada lo aleja enseguida. El español también cuenta: buena parte de quienes trabajan en los negocios de servicios de Naples lo habla, y una página bilingüe ayuda a contratar personal y a atender mejor.'
+    - Trabajamos desde Florida, en línea, con negocios de Naples y de todo Collier County. Nos reunimos por videollamada, cuidamos el tono y la imagen de tu marca y en 24 horas te entregamos la página para revisar, en inglés y, si tu equipo o tus clientes lo necesitan, también en español.
+  en:
+    title: Naples, a market that notices details
+    paras:
+    - 'In Naples, small businesses gather around Fifth Avenue South, Third Street South, the pier and the golf and beach clubs. There are boutiques, galleries, carefully run restaurants, spas, aesthetic clinics, and real estate and wealth management offices. Outside the center, in Golden Gate, East Naples or out toward Immokalee, work much of the crew that keeps the city running: landscapers, house cleaners, pool technicians, painters and contractors.'
+    - 'The year runs on the season. From late fall to spring, winter residents arrive, many from the Midwest and the Northeast, and demand jumps overnight: restaurant reservations, home maintenance, concierge services and property care. When they leave, many owners still need someone to check on their home, especially during hurricane season. These customers compare at their own pace and notice the details: good photos, well-written copy, clear prices or an easy way to book. A careless site turns them away fast. Spanish matters too: many of the people who work in Naples service businesses speak it, and a bilingual site helps you both hire and serve.'
+    - We work online from Florida with businesses in Naples and throughout Collier County. We meet by video call, take care of your brand's tone and look, and deliver your site in 24 hours for review, in English and, if your team or customers need it, in Spanish as well.

@@ -35,6 +35,14 @@ faq:
   a_es: 'Trabajamos 100% en línea desde Florida: nos reunimos por videollamada o WhatsApp y te entregamos todo a distancia.'
   q_en: Can we meet in person?
   a_en: 'We work 100% online from Florida: we meet by video call or WhatsApp and deliver everything remotely.'
+- q_es: Tengo una tienda pequeña con productos propios. ¿Pueden mostrar mi catálogo?
+  a_es: Sí. Podemos presentar tus productos con fotos, descripciones y precios, y enlazar a tu tienda en línea si ya tienes una.
+  q_en: I have a small shop with my own products. Can you show my catalog?
+  a_en: Yes. We can present your products with photos, descriptions and prices, and link to your online store if you already have one.
+- q_es: Soy contratista en zonas inundables de Pinellas. ¿Qué conviene destacar?
+  a_es: Tu licencia, tu experiencia con reparaciones tras tormentas y fotos de trabajos en la zona. También ayuda explicar paso a paso cómo es el proceso con el cliente.
+  q_en: I am a contractor in flood-prone parts of Pinellas. What should I highlight?
+  a_en: Your license, your experience with post-storm repairs and photos of local jobs. It also helps to explain your process with customers step by step.
 projects:
 - smelling-clean
 - the-sweet-zone
@@ -71,3 +79,16 @@ en:
   - icon: fa-solid fa-gauge-high
     title: FAST AND LIGHT
     desc: Sites that load instantly on mobile, which Google rewards.
+local:
+  es:
+    title: St. Pete, negocios con carácter propio
+    paras:
+    - St. Petersburg tiene una escena de negocios independientes muy viva. En Central Avenue, el Grand Central District y el EDGE District abren cafés, cervecerías artesanales, tiendas de discos, estudios de tatuaje, galerías y restaurantes pequeños, rodeados de murales que se han vuelto parte de la identidad de la ciudad. El Museo Dalí y el frente marítimo del centro atraen visitantes todo el año, y hacia el oeste, St. Pete Beach y Treasure Island suman alquileres, excursiones en barco y negocios de playa.
+    - 'Aquí el cliente valora lo local y lo auténtico. Muchos prefieren apoyar a un negocio del barrio antes que a una cadena, pero para eso necesitan encontrarlo y entender rápido qué lo hace distinto. Una página genérica no ayuda; una que muestre tu estilo, tu historia y tus productos con fotos propias sí. Al mismo tiempo, la ciudad tiene una parte práctica: después de las tormentas de los últimos años, muchas casas de las zonas bajas, como Shore Acres o Snell Isle, han necesitado reparaciones, elevación o remodelación, y los vecinos buscan contratistas con experiencia en la zona y licencia visible. Los sitios de brunch, los estudios de yoga y las tiendas de mascotas del Old Northeast o de Kenwood viven de esa fidelidad.'
+    - Desde Florida trabajamos en línea con negocios de St. Pete y de toda Pinellas. Partimos de tu marca, tus colores y tus fotos, y en 24 horas te entregamos la página para revisar, en inglés o en los dos idiomas. Pago único, sin mensualidad obligatoria.
+  en:
+    title: St. Pete, businesses with their own character
+    paras:
+    - St. Petersburg has a lively independent business scene. Along Central Avenue, the Grand Central District and the EDGE District, you find cafés, craft breweries, record stores, tattoo studios, galleries and small restaurants, surrounded by murals that have become part of the city's identity. The Dalí Museum and the downtown waterfront draw visitors all year, and to the west, St. Pete Beach and Treasure Island add rentals, boat tours and beach businesses.
+    - 'Customers here care about local and authentic. Many would rather support a neighborhood business than a chain, but first they need to find it and quickly see what makes it different. A generic site does not help; one that shows your style, your story and your products in your own photos does. The city has a practical side too: after the storms of recent years, many homes in low-lying areas such as Shore Acres or Snell Isle have needed repairs, elevation or remodeling, and residents look for contractors with local experience and a license in plain view. Brunch spots, yoga studios and pet shops in Old Northeast or Kenwood live on that kind of loyalty.'
+    - We work online from Florida with businesses in St. Pete and across Pinellas County. We start from your brand, colors and photos, and in 24 hours deliver your site for review, in English or in both languages. One-time payment, no required monthly fee.

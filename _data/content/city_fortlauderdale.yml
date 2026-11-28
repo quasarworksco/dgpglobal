@@ -35,6 +35,14 @@ faq:
   a_es: 'Trabajamos 100% en línea desde Florida: nos reunimos por videollamada o WhatsApp y te entregamos todo a distancia.'
   q_en: Can we meet in person?
   a_en: 'We work 100% online from Florida: we meet by video call or WhatsApp and deliver everything remotely.'
+- q_es: Tengo un negocio de servicios náuticos. ¿Qué debería mostrar la página?
+  a_es: Los servicios que ofreces, los tipos y tamaños de embarcación que atiendes, las marinas donde trabajas y una forma rápida de pedir disponibilidad. Te ayudamos a ordenarlo.
+  q_en: I run a marine services business. What should the site show?
+  a_en: The services you offer, the types and sizes of boats you work on, the marinas you cover and a quick way to check availability. We help you organize it.
+- q_es: Parte de mis clientes hablan portugués. ¿Pueden añadirlo?
+  a_es: Nuestras páginas son en español e inglés. Si necesitas una sección en portugués, nos la envías traducida y la incorporamos con gusto.
+  q_en: Some of my customers speak Portuguese. Can you add it?
+  a_en: Our sites are built in English and Spanish. If you need a section in Portuguese, send us the translated text and we will gladly add it.
 projects:
 - smelling-clean
 - pina-water-system
@@ -72,3 +80,16 @@ en:
   - icon: fa-solid fa-language
     title: CUSTOMERS FROM EVERYWHERE
     desc: Broward is very diverse. Sites in English and Spanish so every customer understands you.
+local:
+  es:
+    title: Fort Lauderdale, vida junto al agua
+    paras:
+    - Fort Lauderdale está cruzada por canales y marinas, y buena parte de su economía gira en torno al agua. Alrededor del río New River y de la zona de la calle 17 trabajan talleres náuticos, tapiceros de barcos, electricistas marinos, capitanes, empresas de limpieza de cascos y proveedores de yates. Port Everglades suma cruceros y carga, y Las Olas Boulevard reúne restaurantes, tiendas, galerías y oficinas. Más al oeste, Plantation, Sunrise, Davie y Weston tienen una vida más residencial, con clínicas, escuelas, gimnasios y servicios para familias.
+    - El público de Broward es muy variado. Hay residentes de toda la vida, familias latinas, caribeñas y brasileñas, turistas de paso por el aeropuerto o el puerto, y tripulaciones que pasan semanas en la ciudad mientras reparan un barco. Cada uno busca algo distinto, pero casi todos lo hacen desde el móvil y con prisa. Un capitán quiere saber si puedes atender su embarcación esta semana; una familia de Pembroke Pines quiere ver precios y reseñas; un visitante busca dónde cenar cerca de la playa. Tu página debe decir rápido qué haces, dónde estás y cómo te contactan.
+    - Trabajamos a distancia desde Florida para negocios de Fort Lauderdale y todo el condado. Lo coordinamos por videollamada o WhatsApp y en 24 horas tienes tu página para revisar, en inglés, en español o en ambos idiomas, con un pago único.
+  en:
+    title: Fort Lauderdale, life on the water
+    paras:
+    - Fort Lauderdale is laced with canals and marinas, and much of its economy revolves around the water. Along the New River and the 17th Street area you find marine repair shops, boat upholsterers, marine electricians, captains, hull cleaning crews and yacht suppliers. Port Everglades adds cruises and cargo, and Las Olas Boulevard brings together restaurants, shops, galleries and offices. Further west, Plantation, Sunrise, Davie and Weston have a more residential feel, with clinics, schools, gyms and family services.
+    - Broward's customer base is very mixed. There are lifelong residents; Latino, Caribbean and Brazilian families; tourists passing through the airport or the port; and boat crews who spend weeks in town while a vessel is being repaired. Each wants something different, but almost all of them search on their phones and in a hurry. A captain wants to know whether you can take his boat this week; a family in Pembroke Pines wants to see prices and reviews; a visitor is looking for dinner near the beach. Your site needs to say quickly what you do, where you are and how to reach you.
+    - We work remotely from Florida for businesses in Fort Lauderdale and across the county. We coordinate by video call or WhatsApp, and in 24 hours your site is ready to review, in English, Spanish or both, for a one-time payment.

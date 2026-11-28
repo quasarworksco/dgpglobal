@@ -35,6 +35,14 @@ faq:
   a_es: 'Trabajamos 100% en línea desde Florida: nos reunimos por videollamada o WhatsApp y te entregamos todo a distancia.'
   q_en: Can we meet in person?
   a_en: 'We work 100% online from Florida: we meet by video call or WhatsApp and deliver everything remotely.'
+- q_es: Atiendo propiedades en la isla de Palm Beach. ¿Pueden darle a mi página un estilo más elegante?
+  a_es: Sí. Trabajamos un diseño sobrio, con buenas fotos y textos cuidados, pensado para clientes que esperan un servicio de alto nivel.
+  q_en: I service properties on Palm Beach island. Can you give my site a more refined style?
+  a_en: Yes. We work with a clean, restrained design, strong photos and careful copy, aimed at clients who expect high-end service.
+- q_es: ¿Pueden añadir un botón para agendar una consulta?
+  a_es: Sí. Podemos enlazar tu calendario actual o, con el plan Premium, incluir un sistema de reservas en la propia página.
+  q_en: Can you add a button to book a consultation?
+  a_en: Yes. We can link your existing calendar or, with the Premium plan, include a booking system on the site itself.
 projects:
 - pina-water-system
 - smelling-clean
@@ -72,3 +80,16 @@ en:
   - icon: fa-solid fa-location-dot
     title: ALL OF PALM BEACH
     desc: From Jupiter to Boca Raton, we show your service areas so nearby customers find you.
+local:
+  es:
+    title: West Palm Beach, ciudad de oficinas y oficios
+    paras:
+    - West Palm Beach ha cambiado mucho en los últimos años. El centro, entre Clematis Street y la zona de The Square, se ha llenado de oficinas de empresas financieras, despachos de abogados, restaurantes y apartamentos nuevos. Al otro lado del Intracoastal, la isla de Palm Beach mantiene una demanda constante de servicios de alto nivel para casas y propiedades. Hacia el oeste, Wellington vive alrededor del mundo ecuestre, y al norte y al sur, desde Jupiter hasta Boca Raton, cada ciudad tiene sus propios clientes.
+    - 'Eso deja dos grupos de negocios con necesidades diferentes. Contadores, agentes de seguros, consultorios médicos, abogados e inmobiliarias necesitan una página que transmita seriedad, explique bien sus servicios y facilite agendar una consulta. Plomeros, electricistas, techadores, empresas de aire acondicionado y jardineros necesitan otra cosa: que el cliente vea fotos de trabajos, sepa que tienen licencia y pueda llamar en un toque, sobre todo en verano y en temporada de tormentas. En ambos casos ayuda tener la página en inglés y en español, porque en el condado hay una comunidad hispana grande, con muchos guatemaltecos, cubanos y puertorriqueños.'
+    - Trabajamos en línea desde Florida y atendemos todo Palm Beach County sin visitas. Hablamos por videollamada o WhatsApp, revisamos tu información y en 24 horas tienes una página lista para revisar. El pago es único. Si ya tienes logo, colores de marca o fotos profesionales, trabajamos a partir de ellos; si no, lo mantenemos limpio y sencillo.
+  en:
+    title: West Palm Beach, offices and trades
+    paras:
+    - West Palm Beach has changed a lot in recent years. Downtown, between Clematis Street and The Square, has filled with financial firms, law offices, restaurants and new apartments. Across the Intracoastal, the island of Palm Beach keeps steady demand for high-end home and property services. To the west, Wellington revolves around the equestrian world, and to the north and south, from Jupiter to Boca Raton, every city has its own customers.
+    - 'That leaves two groups of businesses with different needs. Accountants, insurance agents, medical practices, attorneys and real estate offices need a site that conveys professionalism, explains services well and makes it easy to schedule a consultation. Plumbers, electricians, roofers, A/C companies and landscapers need something else: customers who can see photos of past jobs, confirm the license and call in one tap, especially in summer and storm season. Either way, having the site in English and Spanish helps, because the county has a large Hispanic community, including many Guatemalan, Cuban and Puerto Rican families.'
+    - We work online from Florida and serve all of Palm Beach County without site visits. We talk by video call or WhatsApp, review your information and in 24 hours you have a site ready to review. It is a one-time payment. If you already have a logo, brand colors or professional photos, we build around them; if not, we keep it clean and simple.

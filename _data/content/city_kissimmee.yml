@@ -35,6 +35,14 @@ faq:
   a_es: 'Trabajamos 100% en línea desde Florida: nos reunimos por videollamada o WhatsApp y te entregamos todo a distancia.'
   q_en: Can we meet in person?
   a_en: 'We work 100% online from Florida: we meet by video call or WhatsApp and deliver everything remotely.'
+- q_es: Ofrezco transporte desde el aeropuerto a los parques. ¿Pueden añadir un formulario de reserva?
+  a_es: Sí. Incluimos un formulario con fecha, hora, número de pasajeros y punto de recogida, que te llega por correo o WhatsApp.
+  q_en: I offer airport-to-park transportation. Can you add a booking form?
+  a_en: Yes. We add a form with date, time, number of passengers and pickup point, which reaches you by email or WhatsApp.
+- q_es: Mis clientes vienen de otros países. ¿La página funciona para ellos?
+  a_es: Sí. Se abre desde cualquier país, y con la versión en español e inglés cubres a buena parte de los visitantes de América Latina y de habla inglesa.
+  q_en: My customers come from other countries. Will the site work for them?
+  a_en: Yes. It opens from any country, and with Spanish and English versions you reach many visitors from Latin America and English-speaking countries.
 projects:
 - orange-ultrasound
 - mq-store
@@ -70,3 +78,16 @@ en:
   - icon: fa-solid fa-calendar-check
     title: BOOKINGS & APPOINTMENTS
     desc: Buttons to book, request a quote or message you on WhatsApp in one tap.
+local:
+  es:
+    title: Kissimmee, entre turistas y vecinos
+    paras:
+    - 'Kissimmee está a pocos minutos de los parques de Disney, y la carretera 192 lo demuestra: hoteles, restaurantes, tiendas de recuerdos, alquiler de autos y atracciones de un extremo a otro. Alrededor hay miles de casas vacacionales que necesitan limpieza entre huéspedes, mantenimiento de piscinas, lavandería, reparaciones rápidas y administración. Ese movimiento ha creado muchísimos trabajos y pequeños negocios en Osceola County, muchos de ellos de dueños latinos. Muchos dueños viven fuera del estado y contratan esos servicios por internet sin venir.'
+    - 'La comunidad puertorriqueña es una de las más grandes de la zona, y junto a ella viven familias venezolanas, colombianas, dominicanas y mexicanas, en lugares como Buenaventura Lakes, Poinciana, Campbell City o el centro histórico de Kissimmee junto al lago Toho. Esas familias buscan en español servicios del día a día: panaderías, comida criolla, peluquerías, talleres, preparación de impuestos, abogados de inmigración y clínicas. Al mismo tiempo, el turista busca en inglés, a veces desde otro país. Una página que sirva a los dos, que cargue rápido y que deje reservar o pedir un traslado en pocos pasos marca la diferencia para un negocio de aquí. También conviene mostrar si atiendes Celebration, St. Cloud o la zona de Four Corners, donde se concentran muchas casas de alquiler.'
+    - 'Hacemos todo en línea desde Florida: videollamada, WhatsApp y entrega a distancia. En 24 horas recibes tu página lista para revisar, en español, inglés o ambos. El pago es único y la página es tuya.'
+  en:
+    title: Kissimmee, for tourists and neighbors
+    paras:
+    - 'Kissimmee sits minutes from the Disney parks, and Highway 192 shows it: hotels, restaurants, souvenir shops, car rentals and attractions from one end to the other. Around them are thousands of vacation homes that need turnover cleaning between guests, pool service, laundry, quick repairs and property management. All that activity has created a great many jobs and small businesses in Osceola County, many of them Latino-owned. Owners who live out of state often hire those services online without ever visiting.'
+    - 'The Puerto Rican community is one of the largest in the area, living alongside Venezuelan, Colombian, Dominican and Mexican families in places like Buenaventura Lakes, Poinciana, Campbell City and historic downtown Kissimmee by Lake Toho. These families search in Spanish for everyday services: bakeries, comida criolla, hair salons, auto shops, tax preparation, immigration lawyers and clinics. Tourists, meanwhile, search in English, sometimes from another country. A site that serves both, loads fast and lets people book or request a ride in a few steps makes a real difference for a local business. It also helps to show whether you cover Celebration, St. Cloud or the Four Corners area, where many rental homes are clustered.'
+    - 'We do everything online from Florida: video calls, WhatsApp and remote delivery. In 24 hours you get your site ready to review, in Spanish, English or both. It is a one-time payment and the site is yours.'

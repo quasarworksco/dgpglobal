@@ -35,6 +35,14 @@ faq:
   a_es: 'Trabajamos 100% en línea desde Florida: nos reunimos por videollamada o WhatsApp y te entregamos todo a distancia.'
   q_en: Can we meet in person?
   a_en: 'We work 100% online from Florida: we meet by video call or WhatsApp and deliver everything remotely.'
+- q_es: Trabajo sobre todo en comunidades nuevas como Tradition. ¿Lo pueden mencionar?
+  a_es: Sí. Incluimos los barrios y comunidades donde trabajas para que los vecinos de cada uno vean que los atiendes.
+  q_en: I mostly work in new communities like Tradition. Can you mention them?
+  a_en: Yes. We list the neighborhoods and communities you work in so residents of each one can see you serve them.
+- q_es: Atiendo desde Stuart hasta Vero Beach. ¿Cabe todo en la página?
+  a_es: Sí. Mostramos tu zona de servicio completa, ciudad por ciudad, para que el cliente sepa enseguida si llegas hasta él.
+  q_en: I cover everything from Stuart to Vero Beach. Does it all fit on the site?
+  a_en: Yes. We show your full service area, city by city, so customers know right away whether you reach them.
 projects:
 - caibo-construction
 - smelling-clean
@@ -71,3 +79,16 @@ en:
   - icon: fa-solid fa-location-dot
     title: THE WHOLE TREASURE COAST
     desc: Port St. Lucie, Fort Pierce, Stuart and nearby, clearly shown for Google.
+local:
+  es:
+    title: Port St. Lucie, barrios que aún se estrenan
+    paras:
+    - Port St. Lucie ha pasado en pocas décadas de ser una zona de casas dispersas a una de las ciudades más grandes de la costa este de Florida. Al oeste de la I-95, Tradition y las comunidades de Southern Grove y Riverland siguen creciendo con casas, escuelas, consultorios y centros comerciales nuevos. Cada primavera, el entrenamiento de los Mets en Clover Park trae aficionados, y a lo largo de US-1, Port St. Lucie Boulevard y Gatlin Boulevard se concentran restaurantes, talleres, gimnasios y tiendas.
+    - 'La mayoría de los vecinos nuevos llega del sur de Florida o del noreste buscando más espacio, y muchos son familias jóvenes o jubilados que estrenan casa. Eso genera una demanda constante de servicios: cercas, pantallas para patios, piscinas, aire acondicionado, control de plagas, paisajismo, limpieza y cuidado de niños y mascotas. En un mercado así, el primero en aparecer con una página clara y confiable suele llevarse la llamada. También hay una comunidad hispana creciente, y muchos negocios agradecen poder atender en los dos idiomas, desde Fort Pierce hasta Stuart y Jensen Beach. Las urbanizaciones nuevas suelen tener grupos de vecinos en internet, donde un enlace a tu página se comparte con facilidad.'
+    - Trabajamos a distancia desde Florida con negocios de toda la Treasure Coast. Por videollamada o WhatsApp recogemos tu información, y en 24 horas tienes tu página lista para revisar. Es un pago único, ideal si estás empezando y quieres salir con buena imagen desde el principio.
+  en:
+    title: Port St. Lucie, neighborhoods still brand new
+    paras:
+    - In just a few decades, Port St. Lucie has gone from a scattered collection of homes to one of the largest cities on Florida's east coast. West of I-95, Tradition and the communities of Southern Grove and Riverland keep growing with new homes, schools, medical offices and shopping centers. Every spring, Mets training at Clover Park brings in fans, and along US-1, Port St. Lucie Boulevard and Gatlin Boulevard you find restaurants, auto shops, gyms and stores.
+    - 'Most new residents come from South Florida or the Northeast looking for more space, and many are young families or retirees moving into a new home. That creates steady demand for services: fencing, patio screens, pools, A/C, pest control, landscaping, cleaning, childcare and pet care. In a market like this, the first business to show up with a clear, trustworthy site often gets the call. There is also a growing Hispanic community, and many businesses benefit from serving customers in both languages, from Fort Pierce to Stuart and Jensen Beach. New subdivisions also tend to have active neighborhood groups online, where a link to your site gets shared easily.'
+    - We work remotely from Florida with businesses across the Treasure Coast. Over video call or WhatsApp we gather your information, and in 24 hours your site is ready to review. It is a one-time payment, a good fit if you are just starting out and want a solid image from day one.

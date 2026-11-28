@@ -35,6 +35,14 @@ faq:
   a_es: 'Sí, es uno de nuestros fuertes: galería de obras, licencias, zonas de servicio y formulario de estimado.'
   q_en: Do you build sites for contractors and home services?
   a_en: 'Yes, it is one of our strengths: project gallery, licenses, service areas and an estimate form.'
+- q_es: ¿Pueden preparar mi página antes de que empiece la temporada alta?
+  a_es: Sí. Como la entregamos en 24 horas, puedes pedirla unas semanas antes del invierno y tener tiempo para revisar fotos, precios y horarios con calma.
+  q_en: Can you have my site ready before high season starts?
+  a_en: Yes. Since we deliver in 24 hours, you can order it a few weeks before winter and still have time to review photos, prices and hours calmly.
+- q_es: Hago trabajos de reparación tras tormentas. ¿Cómo debería presentarlo?
+  a_es: Recomendamos una sección clara con los servicios de emergencia, tu licencia y seguro, fotos de antes y después y un botón para pedir inspección. Te ayudamos a redactarla.
+  q_en: I do storm repair work. How should I present it?
+  a_en: We recommend a clear section with your emergency services, license and insurance, before-and-after photos and a button to request an inspection. We help you write it.
 projects:
 - caibo-construction
 - pina-water-system
@@ -71,3 +79,16 @@ en:
   - icon: fa-solid fa-location-dot
     title: SERVICE AREAS
     desc: Lee and Collier counties are big. We show exactly which cities you cover so Google shows you to nearby searchers.
+local:
+  es:
+    title: 'Fort Myers: temporada, obras y río'
+    paras:
+    - Fort Myers vive de varias cosas a la vez. El centro histórico junto al río Caloosahatchee tiene restaurantes, bares y tiendas pequeñas; Fort Myers Beach y la isla de Sanibel atraen turismo; y cada primavera los entrenamientos de béisbol de grandes ligas llenan la ciudad de visitantes. Alrededor, en sitios como Lehigh Acres, Gateway, Estero y la zona de Colonial Boulevard, se han levantado barrios enteros que necesitan contratistas, técnicos de aire acondicionado, jardineros, limpiadoras y talleres. La temporada también llena los restaurantes y comercios de McGregor Boulevard y del River District en el centro.
+    - 'Después del huracán Ian, muchas familias y negocios de la zona pasaron meses reconstruyendo, y eso cambió lo que la gente busca en Google. Hoy un cliente de Fort Myers quiere ver trabajos terminados, la licencia del contratista, si tiene seguro y cuánto tarda en dar un estimado. En invierno, además, llega la temporada alta: residentes de temporada que abren sus casas, buscan quién les limpie la piscina o les revise el techo, y quieren resolverlo en pocos días. Una página que responda esas preguntas antes de la llamada ahorra tiempo a los dos.'
+    - El suroeste de Florida es donde más trabajamos. Lo hacemos todo en línea, por videollamada o WhatsApp, y entregamos tu página en 24 horas lista para revisar. Puede estar en inglés, en español o en ambos, algo útil en una zona con mucha mano de obra latina y clientes que hablan los dos idiomas.
+  en:
+    title: 'Fort Myers: season, building and the river'
+    paras:
+    - Fort Myers runs on several things at once. The historic downtown along the Caloosahatchee River has restaurants, bars and small shops; Fort Myers Beach and Sanibel draw tourists; and every spring, major league training camps fill the city with visitors. Around it, in places like Lehigh Acres, Gateway, Estero and the Colonial Boulevard area, entire neighborhoods have gone up that need contractors, A/C technicians, landscapers, cleaners and auto shops. Snowbird season also fills restaurants and shops along McGregor Boulevard and in the downtown River District.
+    - 'After Hurricane Ian, many families and businesses in the area spent months rebuilding, and that changed what people search for on Google. A Fort Myers customer today wants to see finished jobs, the contractor''s license, proof of insurance and how fast they can get an estimate. Winter brings high season on top of that: seasonal residents open up their homes, look for someone to clean the pool or check the roof, and want it handled within days. A site that answers those questions before the phone call saves time on both sides.'
+    - Southwest Florida is where we do most of our work. We handle everything online, by video call or WhatsApp, and deliver your site in 24 hours ready to review. It can be in English, Spanish or both, which helps in an area with a large Latino workforce and customers who speak either language.

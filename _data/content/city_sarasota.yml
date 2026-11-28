@@ -35,6 +35,14 @@ faq:
   a_es: 'Trabajamos 100% en línea desde Florida: nos reunimos por videollamada o WhatsApp y te entregamos todo a distancia.'
   q_en: Can we meet in person?
   a_en: 'We work 100% online from Florida: we meet by video call or WhatsApp and deliver everything remotely.'
+- q_es: Doy clases o talleres en Sarasota. ¿Pueden mostrar mi calendario?
+  a_es: Sí. Podemos añadir una sección con tus próximas fechas y un formulario de inscripción, o enlazar el sistema que ya uses.
+  q_en: I teach classes or workshops in Sarasota. Can you show my schedule?
+  a_en: Yes. We can add a section with your upcoming dates and a sign-up form, or link to the system you already use.
+- q_es: Muchos clientes me conocen solo en temporada. ¿Cómo los mantengo durante el año?
+  a_es: Ayuda tener un formulario para que dejen su correo y un botón de WhatsApp. Así pueden escribirte desde su ciudad de origen y reservar antes de volver.
+  q_en: Many customers only know me during the season. How do I keep them year-round?
+  a_en: An email sign-up form and a WhatsApp button help. That way they can message you from back home and book before they return.
 projects:
 - pina-water-system
 - caibo-construction
@@ -71,3 +79,16 @@ en:
   - icon: fa-solid fa-location-dot
     title: FROM BRADENTON TO NORTH PORT
     desc: We show your service areas so Google shows you to nearby searchers.
+local:
+  es:
+    title: Sarasota, cultura, playa y temporada
+    paras:
+    - Sarasota tiene fama de ciudad cultural, con el Museo Ringling, la ópera, los teatros y una oferta de arte poco común para su tamaño. Esa vida cultural convive con las playas de Siesta Key y Lido Key, los comercios y restaurantes de St. Armands Circle y un centro con galerías, cafés y boutiques. Hacia el este, Lakewood Ranch se ha convertido en una de las comunidades planificadas más conocidas del estado, con familias jóvenes, escuelas y nuevos centros comerciales. En el centro y en Main Street también hay muchos salones, estudios de bienestar y oficinas profesionales.
+    - La temporada de invierno cambia la ciudad. Llegan residentes del Medio Oeste, del noreste y de Canadá que pasan aquí varios meses, y con ellos crece la demanda de restaurantes, clases, servicios de salud y bienestar, cuidado de casas, limpieza y mantenimiento de piscinas. Es un cliente que lee con atención, revisa reseñas y prefiere negocios que expliquen con claridad lo que ofrecen. Fuera de temporada, la clientela es más local y familiar, sobre todo en Bradenton, Venice y North Port, y busca servicios cercanos y de confianza. Una buena página atiende a los dos públicos sin cambiar de tono.
+    - 'Nosotros trabajamos en línea desde Florida y no hacemos visitas, pero eso no resta cercanía: hablamos por videollamada o WhatsApp, te escuchamos y en 24 horas tienes la página lista para revisar. Puede estar en inglés y, si lo necesitas, también en español.'
+  en:
+    title: Sarasota, culture, beaches and the season
+    paras:
+    - Sarasota is known as a cultural city, with the Ringling Museum, the opera, theaters and an arts scene that is unusual for a city its size. That cultural life sits alongside the beaches of Siesta Key and Lido Key, the shops and restaurants of St. Armands Circle and a downtown with galleries, cafés and boutiques. To the east, Lakewood Ranch has become one of the best-known planned communities in the state, with young families, schools and new shopping centers. Downtown and Main Street are also home to plenty of salons, wellness studios and professional offices.
+    - Winter season changes the city. Residents from the Midwest, the Northeast and Canada arrive to spend several months, and demand grows for restaurants, classes, health and wellness services, home watch, cleaning and pool maintenance. These customers read carefully, check reviews and prefer businesses that explain clearly what they offer. Off season, the clientele is more local and family-oriented, especially in Bradenton, Venice and North Port, and looks for nearby providers they can trust. A good website serves both audiences without changing its voice.
+    - 'We work online from Florida and do not make site visits, but that does not make us distant: we talk by video call or WhatsApp, we listen, and in 24 hours your site is ready to review. It can be in English and, if you need it, in Spanish as well.'

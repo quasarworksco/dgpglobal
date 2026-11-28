@@ -35,6 +35,14 @@ faq:
   a_es: Sí. Somos una agencia bilingüe y muchos de nuestros clientes son negocios latinos que también quieren llegar a clientes americanos.
   q_en: Do you serve Latino businesses in other states?
   a_en: Yes. We are a bilingual agency and many of our clients are Latino-owned businesses that also want to reach American customers.
+- q_es: Estoy en otra zona horaria. ¿Cómo coordinamos?
+  a_es: Acordamos un horario que te funcione para la videollamada y el resto lo resolvemos por WhatsApp o correo. Como el trabajo es en línea, no hace falta coincidir todo el día.
+  q_en: I am in a different time zone. How do we coordinate?
+  a_en: We set a time that works for you for the video call and handle the rest over WhatsApp or email. Since the work is online, we do not need to overlap all day.
+- q_es: ¿Pueden mostrar varias ciudades o estados donde trabajo?
+  a_es: Sí. Creamos una sección con todas tus zonas de servicio y, si tienes varios locales, mostramos cada dirección y teléfono por separado.
+  q_en: Can you show several cities or states where I work?
+  a_en: Yes. We create a section with all your service areas and, if you have several locations, we show each address and phone number separately.
 projects:
 - cleaning-group
 - appliance-solutions-901
@@ -73,3 +81,16 @@ en:
   - icon: fa-solid fa-video
     title: FULLY ONLINE
     desc: Video call or WhatsApp to meet, a written proposal and remote delivery. Fast and hassle-free.
+local:
+  es:
+    title: Negocios de cualquier estado, trabajo a distancia
+    paras:
+    - 'Un negocio pequeño en Estados Unidos se parece mucho de un estado a otro: alguien con un oficio o un producto, pocas horas libres y clientes que lo buscan primero en el teléfono. Da igual si es una empresa de jardinería en Georgia, una taquería en Illinois, una contadora en Nueva Jersey o un contratista en Carolina del Norte. Lo que cambia son los detalles: las ciudades que atiende, las licencias que exige su estado, la temporada fuerte del año y el idioma de sus clientes.'
+    - 'En muchas partes del país hay comunidades latinas que prefieren leer en español, y negocios hispanos que necesitan explicar sus servicios también en inglés para crecer fuera de su barrio. Una página bilingüe bien escrita resuelve las dos cosas a la vez. También importa que la página deje claro dónde trabajas: un cliente en Atlanta, Charlotte o Nashville quiere saber enseguida si llegas a su zona, cuánto tarda una cita y cómo contactarte sin rodeos.'
+    - Estamos en Florida, pero el proceso entero es en línea, así que la distancia no cambia nada. Nos reunimos por videollamada o WhatsApp, te enviamos una propuesta por escrito, recogemos tus fotos y tus textos y en 24 horas tienes la página lista para revisar. Trabajamos en tu zona horaria cuando hace falta, en español o en inglés, y con un pago único.
+  en:
+    title: Businesses in any state, work done remotely
+    paras:
+    - 'Small businesses in the US look a lot alike from state to state: someone with a trade or a product, little spare time and customers who look them up on their phone first. It does not matter whether it is a landscaping company in Georgia, a taquería in Illinois, an accountant in New Jersey or a contractor in North Carolina. What changes are the details: the cities you serve, the licenses your state requires, your busy season and the language your customers speak.'
+    - 'In many parts of the country there are Latino communities who prefer to read in Spanish, and Hispanic-owned businesses that need to explain their services in English as well to grow beyond their neighborhood. A well-written bilingual website handles both at once. It also matters that the site makes clear where you work: a customer in Atlanta, Charlotte or Nashville wants to know right away whether you reach their area, how soon they can get an appointment and how to contact you directly.'
+    - We are based in Florida, but the entire process is online, so distance changes nothing. We meet by video call or WhatsApp, send you a written proposal, collect your photos and copy, and in 24 hours your site is ready to review. We work around your time zone when needed, in English or Spanish, with a one-time payment.

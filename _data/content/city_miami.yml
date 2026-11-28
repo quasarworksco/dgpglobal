@@ -35,6 +35,14 @@ faq:
   a_es: Sí. Trabajamos con negocios de todo el condado y podemos destacar en tu página las zonas exactas donde das servicio.
   q_en: Do you build sites for businesses in Hialeah, Doral or Kendall?
   a_en: Yes. We work with businesses across the county and can highlight on your site the exact areas you serve.
+- q_es: Tengo un restaurante en Miami. ¿Pueden poner mi menú en los dos idiomas?
+  a_es: Sí. Armamos el menú en español e inglés como página propia, fácil de leer en el teléfono y de actualizar cuando cambien platos o precios.
+  q_en: I run a restaurant in Miami. Can you put my menu in both languages?
+  a_en: Yes. We build your menu in English and Spanish as its own page, easy to read on a phone and easy to update when dishes or prices change.
+- q_es: Muchos de mis clientes están fuera de Estados Unidos. ¿La página les sirve?
+  a_es: Sí. La página funciona igual desde cualquier país, y podemos añadir un botón de WhatsApp, que es como suelen escribir los clientes de América Latina.
+  q_en: Many of my clients are outside the United States. Will the site work for them?
+  a_en: Yes. The site works the same from any country, and we can add a WhatsApp button, which is how clients in Latin America usually reach out.
 projects:
 - pina-water-system
 - caibo-construction
@@ -71,3 +79,16 @@ en:
   - icon: fa-brands fa-whatsapp
     title: WHATSAPP FIRST
     desc: Many Miami customers prefer to text on WhatsApp rather than call. Your site puts it one tap away.
+local:
+  es:
+    title: Lo que busca el cliente en Miami
+    paras:
+    - Miami es una ciudad de negocios pequeños con mucha personalidad. En La Pequeña Habana hay ventanitas de café, tabaquerías y restaurantes familiares; en Wynwood y el Design District abren estudios, galerías y tiendas de marca propia; Brickell y el Downtown concentran oficinas, servicios financieros y profesionales que atienden a clientes de toda América Latina. Alrededor, Doral, Kendall, Westchester y la Pequeña Haití tienen su propio ritmo, con talleres, consultorios, panaderías, empresas de importación y servicios del hogar.
+    - 'El cliente de Miami cambia de idioma en la misma frase, y espera que tu página haga lo mismo. Muchos buscan en español, otros en inglés, y una parte llega de fuera: turistas que bajan de un crucero en el puerto, visitantes de fin de semana o empresas de otros países que necesitan un proveedor local. Para un restaurante eso significa un menú bilingüe que se lea bien en el teléfono, con la dirección y el horario a la vista. Para una clínica o un abogado, significa explicar los servicios con claridad en los dos idiomas. Y para cualquier negocio, significa que el cliente pueda escribirte en un toque, porque aquí casi todo se resuelve por mensaje.'
+    - 'Nosotros no tenemos oficina en Miami: trabajamos en línea desde Florida y eso nos permite entregar rápido. Nos cuentas qué haces, revisamos tus fotos y tus textos, y en 24 horas tienes una página en español e inglés escrita por personas, no por un traductor automático. Pagas una vez, sin mensualidad obligatoria.'
+  en:
+    title: What Miami customers look for
+    paras:
+    - Miami is a city of small businesses with plenty of character. Little Havana has coffee windows, cigar shops and family restaurants; Wynwood and the Design District keep adding studios, galleries and independent brands; Brickell and Downtown are packed with offices, financial services and professionals who serve clients from across Latin America. Around them, Doral, Kendall, Westchester and Little Haiti move at their own pace, with auto shops, medical offices, bakeries, import companies and home services.
+    - 'Miami customers switch languages mid-sentence and expect your website to keep up. Many search in Spanish, others in English, and some come from elsewhere: cruise passengers stepping off at the port, weekend visitors, or companies abroad that need a local provider. For a restaurant that means a bilingual menu that reads well on a phone, with the address and hours easy to spot. For a clinic or a law office it means explaining services clearly in both languages. For any business it means letting people message you in one tap, because in Miami almost everything gets settled by text.'
+    - 'We do not have a Miami office: we work online from Florida, and that is part of why we can deliver quickly. You tell us what you do, we go over your photos and copy, and in 24 hours you have a site in English and Spanish written by people, not a machine translator. You pay once, with no required monthly fee.'

@@ -35,6 +35,14 @@ faq:
   a_es: 'Trabajamos 100% en línea desde Florida: nos reunimos por videollamada o WhatsApp y te entregamos todo a distancia.'
   q_en: Can we meet in person?
   a_en: 'We work 100% online from Florida: we meet by video call or WhatsApp and deliver everything remotely.'
+- q_es: Tengo una empresa de transporte de carga. ¿Qué necesita mi página?
+  a_es: Los tipos de carga y rutas que cubres, tu número DOT o MC si quieres mostrarlo, y un formulario de cotización. Así otras empresas te evalúan rápido.
+  q_en: I run a freight trucking company. What does my site need?
+  a_en: The types of freight and routes you cover, your DOT or MC number if you want to show it, and a quote form. That way other companies can evaluate you quickly.
+- q_es: Atiendo clientes en Lakeland, Tampa y Orlando. ¿Necesito tres páginas?
+  a_es: No. Una sola página puede mostrar todas tus zonas de servicio con claridad. Si más adelante quieres páginas por ciudad, lo hablamos.
+  q_en: I serve customers in Lakeland, Tampa and Orlando. Do I need three websites?
+  a_en: No. A single site can show all your service areas clearly. If you want city-specific pages later on, we can talk about it.
 projects:
 - caibo-construction
 - smelling-clean
@@ -71,3 +79,16 @@ en:
   - icon: fa-solid fa-house
     title: NEW NEIGHBORS
     desc: New families arrive every month searching for services on Google. Make sure they find you.
+local:
+  es:
+    title: Lakeland, en el corazón de la I-4
+    paras:
+    - Lakeland está justo a mitad de camino entre Tampa y Orlando, y esa ubicación explica buena parte de su economía. A lo largo de la I-4 y de la carretera 98 se han instalado grandes centros de distribución, y con ellos llegaron empresas de camiones, montacargas, mecánica diésel, mantenimiento de naves y agencias de empleo. La ciudad también tiene una base universitaria, con Florida Southern College y sus edificios de Frank Lloyd Wright, y un centro con lagos, como el Lake Mirror, donde abren cafés, tiendas y restaurantes. En primavera llega otro público, porque los Tigres de Detroit hacen aquí su pretemporada.
+    - 'Polk County sigue sumando vecinos que llegan de Tampa, de Orlando o de otros estados buscando casas más accesibles. Muchos se instalan en comunidades nuevas al sur y al este de la ciudad, en Winter Haven, Auburndale o Haines City, y necesitan casi todo: aire acondicionado, techos, control de plagas, guarderías, dentistas y gimnasios. Como no conocen la zona, eligen por lo que ven en Google. Además, hay negocios que atienden a la vez Lakeland y las dos ciudades grandes, y les conviene que su página deje claro hasta dónde llegan y cómo pedir un precio sin llamar. Las familias hispanohablantes también son una parte creciente del condado.'
+    - Trabajamos a distancia desde Florida con negocios de todo el condado. Nos reunimos por videollamada o WhatsApp, recogemos tus datos y en 24 horas tienes la página lista para revisar, en inglés o en los dos idiomas. Pagas una vez.
+  en:
+    title: Lakeland, in the heart of I-4
+    paras:
+    - Lakeland sits halfway between Tampa and Orlando, and that location explains much of its economy. Large distribution centers have opened along I-4 and Highway 98, bringing trucking companies, forklift services, diesel mechanics, warehouse maintenance and staffing agencies with them. The city also has a college presence, with Florida Southern College and its Frank Lloyd Wright buildings, and a downtown set around lakes like Lake Mirror, where cafés, shops and restaurants keep opening. Spring brings another crowd, since the Detroit Tigers hold spring training here.
+    - 'Polk County keeps gaining residents who come from Tampa, Orlando or other states in search of more affordable homes. Many settle in new communities south and east of the city, in Winter Haven, Auburndale or Haines City, and need nearly everything: A/C, roofing, pest control, childcare, dentists and gyms. Since they do not know the area, they choose based on what they see on Google. There are also businesses that serve Lakeland and both big cities at once, and their site should make clear how far they travel and how to get a price without calling. Spanish-speaking families are a growing part of the county as well.'
+    - We work remotely from Florida with businesses across the county. We meet by video call or WhatsApp, gather your details and in 24 hours your site is ready to review, in English or in both languages. You pay once.

@@ -35,6 +35,14 @@ faq:
   a_es: 'Trabajamos 100% en línea desde Florida: nos reunimos por videollamada o WhatsApp y te entregamos todo a distancia.'
   q_en: Can we meet in person?
   a_en: 'We work 100% online from Florida: we meet by video call or WhatsApp and deliver everything remotely.'
+- q_es: Reparo techos dañados por granizo en Dallas. ¿Qué debería tener mi página?
+  a_es: Fotos de trabajos reales, tu experiencia con reclamos al seguro si la tienes, las ciudades que cubres y un formulario para pedir inspección. Lo organizamos contigo.
+  q_en: I repair hail-damaged roofs in Dallas. What should my site include?
+  a_en: Photos of real jobs, your experience with insurance claims if you have it, the cities you cover and a form to request an inspection. We put it together with you.
+- q_es: ¿Pueden incluir ciudades de Fort Worth y Tarrant County?
+  a_es: Sí. Mostramos todas las ciudades del Metroplex donde trabajas, en Dallas County, Tarrant County o los condados del norte.
+  q_en: Can you include Fort Worth and Tarrant County cities?
+  a_en: Yes. We show every Metroplex city you work in, whether in Dallas County, Tarrant County or the northern counties.
 projects:
 - tecmeca
 - jf-network-solutions
@@ -72,3 +80,16 @@ en:
   - icon: fa-solid fa-language
     title: CUSTOMERS IN TWO LANGUAGES
     desc: Your site in English and Spanish to reach the whole Dallas community.
+local:
+  es:
+    title: Dallas y el Metroplex, ciudad por ciudad
+    paras:
+    - El área de Dallas-Fort Worth es una red de ciudades conectadas por autopistas, y cada una tiene su perfil. Dallas combina el centro de oficinas y el Arts District con barrios de mucha vida local como Oak Cliff, Bishop Arts, Deep Ellum o Pleasant Grove. Al norte, Plano, Frisco, McKinney y Allen han crecido con las empresas que se han mudado a la zona y con familias que buscan casas nuevas. Al oeste y al sur, Irving, Grand Prairie y Arlington concentran almacenes, logística y servicios ligados al aeropuerto DFW.
+    - 'Una parte importante de la población es hispana, sobre todo de origen mexicano, y en muchos barrios hay talleres mecánicos, taquerías, panaderías, tiendas de llantas, constructoras, empresas de limpieza y servicios de impuestos que atienden en español. El clima también marca la demanda: las granizadas de primavera y el calor del verano llenan las búsquedas de techos, reparación de autos, aire acondicionado y fundaciones. Un cliente en Garland o en Mesquite quiere encontrar a alguien cerca, ver que es serio y llamar o escribir por WhatsApp sin dar vueltas. En Frisco o Allen el cliente suele buscar los mismos oficios en inglés, así que las dos versiones cumplen su función.'
+    - Estamos en Florida y trabajamos con negocios de Texas a distancia, por videollamada o WhatsApp, en el horario que te venga bien. En 24 horas recibes tu página lista para revisar, en inglés y en español, con tus zonas de servicio en el Metroplex. Pagas una sola vez.
+  en:
+    title: Dallas and the Metroplex, city by city
+    paras:
+    - The Dallas-Fort Worth area is a web of cities tied together by freeways, and each one has its own profile. Dallas combines the downtown office core and the Arts District with neighborhoods full of local life like Oak Cliff, Bishop Arts, Deep Ellum and Pleasant Grove. To the north, Plano, Frisco, McKinney and Allen have grown with the companies that have relocated to the area and with families looking for new homes. To the west and south, Irving, Grand Prairie and Arlington are home to warehouses, logistics and services tied to DFW Airport.
+    - 'A large share of the population is Hispanic, mostly of Mexican descent, and many neighborhoods have auto shops, taquerías, bakeries, tire shops, builders, cleaning companies and tax services that work in Spanish. The weather shapes demand as well: spring hailstorms and summer heat fill searches with roofing, auto body repair, A/C and foundation work. A customer in Garland or Mesquite wants to find someone nearby, see that they are legitimate and call or message on WhatsApp without the runaround. Suburban customers in Frisco or Allen often search in English for the same trades, so both versions earn their keep.'
+    - We are based in Florida and work with Texas businesses remotely, by video call or WhatsApp, at times that suit you. In 24 hours you get your site ready to review, in English and Spanish, with your service areas across the Metroplex. You pay only once.

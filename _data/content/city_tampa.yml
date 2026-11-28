@@ -35,6 +35,14 @@ faq:
   a_es: Una landing page en 24-48 horas; un sitio de varias páginas en 2-3 días.
   q_en: How long does the website take?
   a_en: A landing page in 24-48 hours; a multi-page site in 2-3 days.
+- q_es: Mi negocio cubre Tampa y también Pasco. ¿Lo pueden mostrar?
+  a_es: Sí. Añadimos las ciudades y condados que atiendes, como Wesley Chapel, Land O' Lakes o Riverview, para que los clientes de cada zona sepan que llegas hasta ellos.
+  q_en: My business covers Tampa and Pasco County too. Can you show that?
+  a_en: Yes. We list the cities and counties you serve, such as Wesley Chapel, Land O' Lakes or Riverview, so customers in each area know you come to them.
+- q_es: Tengo un restaurante en Ybor City. ¿Qué incluye una página para mí?
+  a_es: Menú, horario, ubicación con mapa, fotos del local y enlaces a tus redes y a tus plataformas de pedidos. Si quieres, también en español.
+  q_en: I have a restaurant in Ybor City. What does a site for me include?
+  a_en: Menu, hours, location with a map, photos of the place and links to your social accounts and ordering platforms. In Spanish too, if you like.
 projects:
 - smelling-clean
 - pina-water-system
@@ -70,3 +78,16 @@ en:
   - icon: fa-solid fa-file-invoice-dollar
     title: FAST QUOTES
     desc: A form and WhatsApp so people can ask for a price without calling, which is how many prefer to reach out today.
+local:
+  es:
+    title: De Ybor City a Wesley Chapel
+    paras:
+    - Tampa mezcla historia y crecimiento. Ybor City guarda la herencia cubana, española e italiana de las antiguas fábricas de tabaco y hoy está llena de bares, restaurantes y tiendas pequeñas. Seminole Heights tiene cafés, cervecerías y negocios de barrio; Westshore y el centro concentran oficinas, seguros y servicios profesionales; y el puerto, junto con la base MacDill, sostiene a muchas empresas de logística, mantenimiento y transporte.
+    - 'Hacia el norte y el este, lugares como Wesley Chapel, Riverview, Brandon y Apollo Beach siguen sumando urbanizaciones. Las familias que se mudan ahí buscan en Google lo básico de una casa nueva: aire acondicionado, control de plagas, jardinería, limpieza, cercas, pintura y guarderías. Muchas vienen de otros estados o de Puerto Rico y no tienen recomendaciones de vecinos, así que eligen según lo que ven en internet. Una página clara, con fotos reales, zonas de servicio y un formulario corto para pedir precio tiene ventaja frente a un negocio que solo tiene una red social. La época de tormentas también pesa aquí: en la bahía la gente busca quién proteja ventanas, revise techos o limpie después de un temporal.'
+    - Desde Florida trabajamos en línea con negocios de todo Hillsborough. Nos escribes, hablamos por videollamada o WhatsApp y en 24 horas tienes tu página lista para revisar, en inglés, español o ambos. Pagas una vez y empiezas a recibir consultas.
+  en:
+    title: From Ybor City to Wesley Chapel
+    paras:
+    - Tampa blends history with growth. Ybor City carries the Cuban, Spanish and Italian heritage of its old cigar factories and is now full of bars, restaurants and small shops. Seminole Heights has cafés, breweries and neighborhood businesses; Westshore and downtown are home to offices, insurance agencies and professional services; and the port, along with MacDill Air Force Base, supports plenty of logistics, maintenance and transportation companies.
+    - 'To the north and east, places like Wesley Chapel, Riverview, Brandon and Apollo Beach keep adding subdivisions. Families who move there turn to Google for the basics of a new home: A/C, pest control, landscaping, cleaning, fencing, painting and childcare. Many come from other states or from Puerto Rico and have no neighbors to ask, so they choose based on what they find online. A clear site with real photos, service areas and a short quote form has an edge over a business that only has a social media page. Storm season matters here as well: around the bay, people look for someone to protect windows, inspect roofs or clean up after bad weather.'
+    - We work online from Florida with businesses across Hillsborough County. You reach out, we talk by video call or WhatsApp, and in 24 hours your site is ready to review, in English, Spanish or both. You pay once and start getting inquiries.

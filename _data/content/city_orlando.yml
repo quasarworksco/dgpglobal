@@ -35,6 +35,14 @@ faq:
   a_es: Sí. En Orlando y Kissimmee lo recomendamos para llegar a toda la comunidad.
   q_en: Can the site be in Spanish and English?
   a_en: Yes. In Orlando and Kissimmee we recommend it to reach the whole community.
+- q_es: Mi negocio atiende sobre todo a turistas. ¿Qué debería tener mi página?
+  a_es: Recomendamos ubicación clara con mapa, horarios, precios orientativos y una forma rápida de reservar o escribir. Si recibes visitantes de otros países, conviene tenerla en dos idiomas.
+  q_en: My business mostly serves tourists. What should my site include?
+  a_en: We recommend a clear location with a map, hours, starting prices and a quick way to book or message you. If you get visitors from abroad, having it in two languages helps.
+- q_es: ¿Trabajan con negocios cerca de UCF que atienden a estudiantes?
+  a_es: Sí. Para ese público funcionan bien las páginas rápidas en el teléfono, con promociones visibles, enlaces a tus redes y un mapa para llegar.
+  q_en: Do you work with businesses near UCF that serve students?
+  a_en: Yes. For that audience, fast mobile pages work best, with visible deals, links to your social accounts and a map to find you.
 projects:
 - pina-water-system
 - caibo-construction
@@ -70,3 +78,16 @@ en:
   - icon: fa-solid fa-calendar-check
     title: BOOKINGS & APPOINTMENTS
     desc: For appointment-based services, the Premium plan supports an online booking system.
+local:
+  es:
+    title: Orlando más allá de los parques
+    paras:
+    - Los parques temáticos atraen a millones de visitantes, pero buena parte de los negocios de Orlando atiende a quienes viven aquí. En Mills 50 hay restaurantes vietnamitas y tiendas independientes, en el centro y Thornton Park cafés y bares, y en Lake Nona crece un área de salud, investigación y vivienda nueva. Hacia el este, cerca de la universidad UCF, hay miles de estudiantes que buscan comida, peluquerías, gimnasios y reparación de teléfonos. Al oeste y al sur, en Dr. Phillips, MetroWest y la zona de International Drive, conviven hoteles, restaurantes y servicios para turistas.
+    - La comunidad hispana de Orlando, con una presencia puertorriqueña muy fuerte, influye en cómo se busca y se compra. Hay clientes que prefieren leer en español, otros que se manejan en inglés y muchos que usan los dos. Al mismo tiempo, cada vez llegan más familias de otros estados que necesitan contratistas, limpieza, cuidado de mascotas o un dentista de confianza. Una página aquí tiene que dejar claro si atiendes a turistas, a residentes o a ambos, y facilitar que te escriban o reserven sin tener que llamar. Para un contratista de Clermont o un salón de Winter Garden, esa claridad suele ser lo que convierte una búsqueda en una llamada.
+    - Trabajamos a distancia desde Florida con negocios de todo el centro del estado. Nos reunimos por videollamada, recogemos tu información y en 24 horas te enviamos la página para que la revises. Si tu negocio vive de citas, el plan Premium permite un sistema de reservas en línea.
+  en:
+    title: Orlando beyond the theme parks
+    paras:
+    - The theme parks bring in millions of visitors, but much of Orlando's small business scene serves the people who live here. Mills 50 has Vietnamese restaurants and independent shops, downtown and Thornton Park have cafés and bars, and Lake Nona keeps growing with healthcare, research and new housing. Out east, near UCF, thousands of students look for food, barbers, gyms and phone repair. To the west and south, in Dr. Phillips, MetroWest and around International Drive, hotels, restaurants and tourist services sit side by side.
+    - Orlando's Hispanic community, with a strong Puerto Rican presence, shapes how people search and buy. Some customers prefer to read in Spanish, others stick to English and many use both. Meanwhile, more families keep arriving from other states who need contractors, cleaners, pet care or a dentist they can trust. A website here has to make clear whether you serve tourists, residents or both, and make it easy for people to message or book you without picking up the phone. For a contractor in Clermont or a salon in Winter Garden, that clarity is often what turns a search into a call.
+    - We work remotely from Florida with businesses across Central Florida. We meet by video call, gather your information and send you the site to review within 24 hours. If your business runs on appointments, the Premium plan supports an online booking system.

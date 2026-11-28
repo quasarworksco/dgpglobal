@@ -35,6 +35,14 @@ faq:
   a_es: 'Trabajamos 100% en línea desde Florida: nos reunimos por videollamada o WhatsApp y te entregamos todo a distancia.'
   q_en: Can we meet in person?
   a_en: 'We work 100% online from Florida: we meet by video call or WhatsApp and deliver everything remotely.'
+- q_es: Prefiero hablar por teléfono y no por videollamada. ¿Es posible?
+  a_es: Sí. Podemos hacer todo el proceso por teléfono, WhatsApp o correo, como te resulte más cómodo.
+  q_en: I would rather talk by phone than by video call. Is that possible?
+  a_en: Yes. We can handle the whole process by phone, WhatsApp or email, whichever is easiest for you.
+- q_es: Instalo contraventanas y ventanas de impacto. ¿Cómo presento mis servicios?
+  a_es: Con una sección por producto, fotos de instalaciones reales, tu licencia y una explicación sencilla del proceso, desde la medición hasta la instalación.
+  q_en: I install shutters and impact windows. How should I present my services?
+  a_en: With a section for each product, photos of real installations, your license and a simple explanation of the process, from measuring to installation.
 projects:
 - caibo-construction
 - pina-water-system
@@ -70,3 +78,16 @@ en:
   - icon: fa-solid fa-location-dot
     title: CHARLOTTE COUNTY
     desc: Port Charlotte, Punta Gorda, Englewood and North Port, clearly shown for Google.
+local:
+  es:
+    title: Port Charlotte, oficios que reconstruyen
+    paras:
+    - 'Port Charlotte y el resto del condado de Charlotte conocen bien lo que deja un huracán. Charley en 2004 e Ian en 2022 golpearon fuerte la zona, y en ambos casos la reconstrucción la hicieron en gran parte negocios pequeños: techadores, instaladores de ventanas y contraventanas, electricistas, empresas de mitigación de agua, pintores y fabricantes de jaulas para piscinas. Hoy siguen siendo una parte muy importante de la economía local, junto con los servicios médicos, los restaurantes a lo largo de la Tamiami Trail y los negocios de pesca y navegación en el río Peace y Charlotte Harbor.'
+    - 'Buena parte de los residentes son jubilados, muchos llegados del Medio Oeste y del noreste, y en Punta Gorda, North Port y Englewood también hay familias jóvenes que se mudaron buscando casas más asequibles. Este cliente pregunta mucho antes de contratar: quiere saber si el negocio es de la zona, si tiene licencia y seguro, cuánto tarda y qué garantía ofrece. Prefiere páginas sencillas, con letra legible, información directa y un teléfono que se vea sin buscarlo. Las promesas exageradas le generan desconfianza; los datos claros, no. Muchos tienen hijos en el norte que les ayudan a buscar, así que la página debe entenderse bien para las dos generaciones.'
+    - Trabajamos en línea desde Florida, muy cerca de esta región, con negocios de todo el condado. Hablamos por videollamada o por teléfono, revisamos tus licencias y fotos, y en 24 horas te enviamos la página lista para revisar. Pagas una sola vez.
+  en:
+    title: Port Charlotte, trades that rebuild
+    paras:
+    - 'Port Charlotte and the rest of Charlotte County know what a hurricane leaves behind. Charley in 2004 and Ian in 2022 both hit the area hard, and in each case much of the rebuilding was done by small businesses: roofers, window and shutter installers, electricians, water mitigation companies, painters and pool cage builders. They are still a big part of the local economy today, along with medical services, restaurants along the Tamiami Trail and fishing and boating businesses on the Peace River and Charlotte Harbor.'
+    - 'Many residents are retirees, often from the Midwest and Northeast, and Punta Gorda, North Port and Englewood also have young families who moved in looking for more affordable homes. These customers ask a lot of questions before hiring: whether the business is local, whether it is licensed and insured, how long the job takes and what warranty comes with it. They prefer simple sites with readable text, direct information and a phone number they do not have to hunt for. Overblown promises make them wary; clear facts do not. Many also have adult children up north who help them search, so the site has to make sense to both generations.'
+    - We work online from Florida, close to this region, with businesses across the county. We talk by video call or phone, review your licenses and photos, and in 24 hours we send you the site ready to review. You pay just once.

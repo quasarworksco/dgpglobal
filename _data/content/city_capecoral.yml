@@ -24,9 +24,9 @@ hero:
     en: One-time payment
 faq:
 - q_es: ¿Cuánto tarda mi página web?
-  a_es: 'La tenemos lista para revisar en 24 horas desde que recibimos tu información. Tú la revisas, pedimos tus cambios y la publicamos.'
+  a_es: La tenemos lista para revisar en 24 horas desde que recibimos tu información. Tú la revisas, pedimos tus cambios y la publicamos.
   q_en: How long does my website take?
-  a_en: 'It is ready to review 24 hours after we receive your information. You review it, we make your changes and we publish it.'
+  a_en: It is ready to review 24 hours after we receive your information. You review it, we make your changes and we publish it.
 - q_es: ¿Trabajan con negocios de construcción y servicios del hogar en Cape Coral?
   a_es: 'Sí. Es uno de nuestros fuertes: galería de obras, licencias, zonas de servicio y formulario de estimado.'
   q_en: Do you work with construction and home service businesses in Cape Coral?
@@ -35,6 +35,14 @@ faq:
   a_es: 'Trabajamos 100% en línea desde Florida: nos reunimos por videollamada o WhatsApp y te entregamos todo a distancia.'
   q_en: Can we meet in person?
   a_en: 'We work 100% online from Florida: we meet by video call or WhatsApp and deliver everything remotely.'
+- q_es: Trabajo en muelles y elevadores de barcos. ¿Pueden hacer una página para eso?
+  a_es: Sí. Presentamos cada servicio por separado, con fotos de obras terminadas y un formulario donde el cliente indica su dirección y el tipo de trabajo.
+  q_en: I work on docks and boat lifts. Can you build a site for that?
+  a_en: Yes. We present each service separately, with photos of finished jobs and a form where the customer enters their address and the type of work.
+- q_es: Muchos de mis clientes viven fuera parte del año. ¿Cómo les ayuda la página?
+  a_es: Pueden ver tus servicios, pedir presupuesto y escribirte desde donde estén. Si haces revisiones de casas vacías, lo explicamos con claridad en una sección propia.
+  q_en: Many of my customers live elsewhere part of the year. How does the site help them?
+  a_en: They can see your services, request a quote and message you from wherever they are. If you check on vacant homes, we explain that clearly in its own section.
 projects:
 - caibo-construction
 - smelling-clean
@@ -70,3 +78,16 @@ en:
   - icon: fa-solid fa-location-dot
     title: FOUND NEARBY
     desc: We show your service area so Google shows you to people searching in Cape Coral and nearby.
+local:
+  es:
+    title: Negocios que crecen en Cape Coral
+    paras:
+    - 'Cape Coral es una ciudad de canales. Muchas casas tienen muelle propio y salida al golfo, y eso sostiene a todo un grupo de negocios: construcción y reparación de muelles, elevadores de barcos, mantenimiento de embarcaciones, piscinas con jaula, control de plagas y paisajismo. En el sur, cerca de Cape Coral Parkway y el Club Square, hay restaurantes y comercios, mientras que el norte y el noroeste siguen llenándose de casas nuevas en terrenos que hace pocos años estaban vacíos.'
+    - Gran parte de los clientes son familias que acaban de mudarse, jubilados y propietarios que pasan solo el invierno. Lo que tienen en común es que buscan proveedores por internet y quieren comprobar antes de llamar que el negocio es serio. Después del huracán Ian, además, se fijan mucho en quién tiene licencia, quién ofrece garantía y quién responde rápido. Una página que muestre tus trabajos en la ciudad, explique qué zonas cubres, incluyendo Pine Island o North Fort Myers, y tenga un formulario para pedir estimado le da al cliente lo que necesita para decidirse. Los dueños de barcos, en particular, quieren saber cuánto tardas en llegar a su canal y si te encargas de los permisos.
+    - Nos dedicamos mucho al suroeste de Florida, siempre a distancia. Hablamos por videollamada o WhatsApp, te pedimos fotos de tus proyectos y en 24 horas te entregamos la página lista para revisar, en inglés y en español si lo necesitas. Pagas una vez y no hay mensualidad obligatoria.
+  en:
+    title: Businesses growing in Cape Coral
+    paras:
+    - 'Cape Coral is a city of canals. Many homes have their own dock and Gulf access, and that supports a whole group of businesses: dock building and repair, boat lifts, boat maintenance, screened pool enclosures, pest control and landscaping. In the south, around Cape Coral Parkway and Club Square, you find restaurants and shops, while the north and northwest keep filling with new homes on lots that were empty only a few years ago.'
+    - Many customers are families who just moved in, retirees and owners who only spend the winter here. What they share is that they look for providers online and want to confirm a business is legitimate before calling. Since Hurricane Ian, they also pay close attention to who is licensed, who offers a warranty and who responds quickly. A site that shows your work around town, explains which areas you cover, including Pine Island or North Fort Myers, and has an estimate form gives customers what they need to decide. Boat owners in particular want to know how quickly you can get to their canal and whether you handle the permits.
+    - We focus heavily on Southwest Florida, always remotely. We talk by video call or WhatsApp, ask for photos of your projects and deliver the site in 24 hours ready to review, in English and Spanish if you need it. You pay once and there is no required monthly fee.

@@ -35,6 +35,14 @@ faq:
   a_es: Sí. Estructuramos tu página con tus servicios y tus zonas para Google y te guiamos con tu perfil de Google Business, que es clave para salir en el mapa.
   q_en: Will you help me show up on Google in my city?
   a_en: Yes. We structure your site with your services and service areas for Google and guide you on your Google Business Profile, which is key to showing up on the map.
+- q_es: ¿Pueden incluir información sobre huracanes o servicios de emergencia en mi página?
+  a_es: Sí. Podemos añadir una sección de servicios por tormenta, horarios de emergencia o un aviso que tú actualizas cuando se acerca un huracán. Así tus clientes saben enseguida si estás atendiendo.
+  q_en: Can you add hurricane or emergency service information to my site?
+  a_en: Yes. We can add a storm services section, emergency hours or a notice you update when a hurricane is coming. That way customers know right away whether you are open.
+- q_es: Mi negocio atiende varios condados de Florida. ¿Cómo lo muestran?
+  a_es: Incluimos una sección con los condados y ciudades que cubres, escrita de forma natural para que la entiendan tus clientes y Google. Si tienes más de un local, mostramos cada dirección por separado.
+  q_en: My business serves several Florida counties. How do you show that?
+  a_en: We add a section listing the counties and cities you cover, written naturally so both customers and Google understand it. If you have more than one location, we show each address separately.
 projects:
 - caibo-construction
 - pina-water-system
@@ -73,3 +81,16 @@ en:
   - icon: fa-solid fa-mobile-screen
     title: EVERYTHING ON MOBILE
     desc: Most of your customers find you on their phone. We build fast sites with one-tap calling and WhatsApp.
+local:
+  es:
+    title: Un estado, muchos mercados distintos
+    paras:
+    - Florida no es un solo mercado. Un taller en el Panhandle, una panadería en Hialeah y una empresa de techos en Lee County atienden a clientes que buscan cosas muy diferentes. El turismo mueve buena parte de la economía en Orlando, los Cayos y las playas del Golfo; la construcción y los servicios del hogar crecen con cada familia que se muda al estado; y en casi todas las ciudades hay restaurantes, salones, clínicas y oficinas pequeñas que dependen de los clientes del barrio.
+    - 'Lo que sí se repite de una punta a la otra es la temporada de huracanes. De junio a noviembre la gente busca techos, ventanas de impacto, generadores, limpieza tras tormentas y seguros, y lo hace con prisa desde el teléfono. También se repite la mezcla de idiomas: hay familias cubanas, puertorriqueñas, venezolanas, colombianas, mexicanas y centroamericanas en todo el estado, junto a residentes de invierno que llegan del norte cada año. Una página que se lee bien en español y en inglés, que carga rápido y que deja claro a qué condados sirves tiene mucho ganado antes de que el cliente compare.'
+    - 'En DGP trabajamos desde Florida para negocios de todo el estado, sin importar si estás en Jacksonville, Pensacola, Key West o en medio del corredor de la I-4. Todo se hace en línea: hablamos por videollamada o WhatsApp, nos mandas tu información y en 24 horas tienes tu página lista para revisar, en uno o en los dos idiomas. Pagas una sola vez y la página es tuya.'
+  en:
+    title: One state, many different markets
+    paras:
+    - Florida is not one market. A repair shop in the Panhandle, a bakery in Hialeah and a roofing company in Lee County serve customers who are looking for very different things. Tourism drives much of the economy in Orlando, the Keys and the Gulf beaches; construction and home services grow with every family that moves here; and nearly every city has restaurants, salons, clinics and small offices that live on neighborhood customers.
+    - 'What does repeat from one end of the state to the other is hurricane season. From June through November people search for roofing, impact windows, generators, storm cleanup and insurance, and they do it in a hurry, on their phones. The language mix repeats too: Cuban, Puerto Rican, Venezuelan, Colombian, Mexican and Central American families live all over Florida, alongside winter residents who come down from the North every year. A site that reads well in Spanish and English, loads fast and makes clear which counties you serve is already ahead before the customer starts comparing.'
+    - 'DGP works from Florida for businesses across the whole state, whether you are in Jacksonville, Pensacola, Key West or right on the I-4 corridor. Everything happens online: we talk by video call or WhatsApp, you send us your information and in 24 hours your site is ready to review, in one language or both. You pay once and the website is yours.'

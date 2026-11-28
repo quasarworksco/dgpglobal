@@ -35,6 +35,14 @@ faq:
   a_es: Una landing page en 24-48 horas y un sitio de varias páginas en 2-3 días.
   q_en: How long does it take?
   a_en: A landing page in 24-48 hours and a multi-page site in 2-3 days.
+- q_es: ¿Hacen páginas para negocios relacionados con caballos?
+  a_es: Sí. Podemos crear páginas para servicios ecuestres como entrenamiento, transporte, herrería o venta de alimento, con galería de fotos y formulario de contacto. Tú nos das los detalles del oficio y nosotros los presentamos con claridad.
+  q_en: Do you build websites for horse-related businesses?
+  a_en: Yes. We can build sites for equestrian services such as training, hauling, farrier work or feed sales, with a photo gallery and contact form. You give us the details of your trade and we present them clearly.
+- q_es: Muchos de mis clientes son personas mayores. ¿Pueden hacer la página fácil de leer?
+  a_es: Sí. Usamos letra grande, buen contraste y botones claros para llamar, de modo que cualquier persona encuentre lo que necesita sin complicaciones.
+  q_en: Many of my customers are older adults. Can you make the site easy to read?
+  a_en: Yes. We use large text, strong contrast and clear call buttons so anyone can find what they need without hassle.
 projects:
 - caibo-construction
 - pina-water-system
@@ -70,3 +78,16 @@ en:
   - icon: fa-solid fa-star
     title: REVIEWS & CLOSENESS
     desc: In smaller communities reputation matters a lot. We showcase your reviews and personal service.
+local:
+  es:
+    title: Ocala, entre caballos y barrios nuevos
+    paras:
+    - 'Ocala se conoce como la capital mundial del caballo, y se nota en cuanto sales de la ciudad: granjas, establos, pistas de entrenamiento y todo un sector de veterinarios, herreros, transportistas de caballos, tiendas de alimento y empresas de cercas que viven de esa actividad. Al mismo tiempo, Marion County se ha llenado de casas nuevas, sobre todo hacia el sur y en las comunidades cercanas a The Villages, y de centros de distribución junto a la I-75.'
+    - Eso crea dos tipos de clientes. Por un lado, gente del mundo ecuestre que busca proveedores serios y especializados, y que valora ver experiencia, fotos reales y una forma clara de pedir presupuesto. Por otro, familias y jubilados recién llegados que no conocen a nadie y buscan en Google desde plomeros hasta peluquerías, clínicas o un sitio para comer en el centro, cerca de la plaza. Para los dos, una página sencilla, legible y con tu número bien grande pesa mucho, porque en una ciudad de este tamaño la confianza se gana rápido o se pierde rápido.
+    - 'Trabajamos desde Florida y atendemos a negocios de Ocala sin necesidad de visitas: todo va por videollamada, teléfono o WhatsApp. Te entregamos la página en 24 horas para que la revises, en inglés, en español o en los dos, según tus clientes. Es un pago único y la página queda a tu nombre.'
+  en:
+    title: Ocala, horse country and new neighborhoods
+    paras:
+    - 'Ocala is known as the Horse Capital of the World, and you see it as soon as you leave town: farms, barns, training tracks and a whole sector of vets, farriers, horse transporters, feed stores and fencing companies that depend on that industry. At the same time, Marion County has filled up with new homes, especially to the south and in the communities around The Villages, along with distribution centers near I-75.'
+    - That creates two kinds of customers. On one side are people in the equestrian world looking for serious, specialized providers, who want to see experience, real photos and a clear way to request a quote. On the other are newly arrived families and retirees who do not know anyone yet and use Google to find everything from plumbers to hair salons, clinics or a place to eat downtown near the square. For both, a simple, readable site with your phone number front and center carries a lot of weight, because in a city this size trust is earned quickly or lost quickly.
+    - 'We work from Florida and serve Ocala businesses without in-person visits: everything goes through video calls, phone or WhatsApp. Your site is delivered in 24 hours for you to review, in English, Spanish or both, depending on your customers. It is a one-time payment and the site is registered in your name.'

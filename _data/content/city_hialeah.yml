@@ -35,6 +35,14 @@ faq:
   a_es: 'Trabajamos 100% en línea desde Florida: nos reunimos por videollamada o WhatsApp y te entregamos todo a distancia.'
   q_en: Can we meet in person?
   a_en: 'We work 100% online from Florida: we meet by video call or WhatsApp and deliver everything remotely.'
+- q_es: Mi negocio hace envíos a Cuba y Latinoamérica. ¿Pueden explicar mis servicios en la página?
+  a_es: Sí. Podemos organizar los destinos, los tipos de envío, los horarios y los requisitos en secciones claras, para que el cliente llegue ya informado.
+  q_en: My business ships to Cuba and Latin America. Can you explain my services on the site?
+  a_en: Yes. We can organize destinations, shipping types, hours and requirements into clear sections so customers arrive already informed.
+- q_es: No tengo fotos profesionales. ¿Sirven las del celular?
+  a_es: Sí, siempre que estén bien iluminadas. Te damos consejos sencillos para tomarlas y elegimos las que mejor muestran tu negocio.
+  q_en: I do not have professional photos. Will phone pictures work?
+  a_en: Yes, as long as they are well lit. We give you simple tips for taking them and pick the ones that best show your business.
 projects:
 - mq-store
 - casanova-car-care
@@ -71,3 +79,16 @@ en:
   - icon: fa-brands fa-whatsapp
     title: WHATSAPP ORDERS
     desc: A button so customers message you directly, the way they already do.
+local:
+  es:
+    title: Hialeah, donde el negocio se habla en español
+    paras:
+    - 'En Hialeah, el español es el idioma del día a día. La gran mayoría de los vecinos lo habla en casa, con una comunidad cubana muy arraigada a la que se han sumado venezolanos, nicaragüenses, colombianos y hondureños. Los negocios lo reflejan: cafeterías con ventanita en la avenida Palm, panaderías, carnicerías, farmacias, agencias de envíos a Cuba y Centroamérica, oficinas de seguros, gestorías de impuestos y clínicas pequeñas. En la zona industrial del este y cerca de Medley hay talleres de carrocería, fábricas de muebles, almacenes y empresas de transporte.'
+    - 'El cliente de Hialeah confía en lo que le recomiendan, pero cada vez más comprueba primero en Google. Busca desde el teléfono, en español, cosas muy concretas: un mecánico que abra el sábado, una peluquería sin cita, alguien que arregle el aire hoy mismo. Quiere ver la dirección, el horario, unas fotos del local y un número de WhatsApp. No necesita una página complicada; necesita una que le hable como le habla el dueño del negocio y que funcione bien en un celular. Si además atiendes a clientes de Miami Lakes, Doral o Miami Springs, conviene tener la versión en inglés.'
+    - Trabajamos contigo en español de principio a fin, por videollamada o WhatsApp, desde Florida. Nos mandas fotos y datos, y en 24 horas tienes la página lista para revisar. Pagas una sola vez. Si te resulta más fácil, también podemos resolverlo casi todo con notas de voz.
+  en:
+    title: Hialeah, where business speaks Spanish
+    paras:
+    - 'In Hialeah, Spanish is the everyday language. The vast majority of residents speak it at home, in a deeply rooted Cuban community that has been joined by Venezuelans, Nicaraguans, Colombians and Hondurans. Local businesses reflect that: coffee windows on Palm Avenue, bakeries, butcher shops, pharmacies, shipping agencies to Cuba and Central America, insurance offices, tax preparers and small clinics. In the industrial area on the east side and near Medley there are body shops, furniture makers, warehouses and trucking companies.'
+    - 'Hialeah customers trust word of mouth, but more and more they check Google first. They search on their phones, in Spanish, for very specific things: a mechanic open on Saturday, a walk-in barber, someone to fix the A/C today. They want to see the address, the hours, a few photos of the shop and a WhatsApp number. They do not need a complicated site; they need one that talks to them the way the owner does and works well on a phone. If you also serve customers in Miami Lakes, Doral or Miami Springs, an English version is worth having.'
+    - We work with you in Spanish from start to finish, by video call or WhatsApp, from Florida. You send us photos and details, and in 24 hours your site is ready to review. You pay just once. If it is easier for you, we can handle most of it with voice notes too.
