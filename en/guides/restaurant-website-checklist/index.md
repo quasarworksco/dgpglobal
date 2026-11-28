@@ -54,6 +54,8 @@ If you do catering, private events or weekly specials, give them their own secti
 
 Your Google Business Profile should link to your website and show the same hours and phone number. Read our guide [how to show up on Google Maps](/en/guides/how-to-show-up-on-google-maps/).
 
+Is your restaurant in one of these cities? See our pages for [restaurants in Miami](/en/web-design/restaurants-miami/), [restaurants in Orlando](/en/web-design/restaurants-orlando/) and [restaurants in Houston](/en/web-design/restaurants-houston/).
+
 ## Recently opened a restaurant?
 
 We'll build you a website with your menu, WhatsApp ordering and location, ready in 24 hours and in two languages. See our [web design plans](/en/web-design/) or [request a free audit](/en/free-audit/) if you already have a site.

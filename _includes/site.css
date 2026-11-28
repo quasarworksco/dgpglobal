@@ -1092,6 +1092,11 @@ a.ctrl-btn{text-decoration:none;display:inline-block}
 .article-body strong{color:var(--black)}
 .article-body blockquote{margin:24px 0;padding:16px 20px;border-left:3px solid var(--blue);background:rgba(20,56,204,.04);font-size:15px;color:var(--muted)}
 .article-body blockquote p{margin:0}
+.article-body table{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:15px;line-height:1.5}
+.article-body th{text-align:left;font-weight:700;color:var(--black);background:rgba(20,56,204,.05);border-bottom:2px solid rgba(20,56,204,.25)}
+.article-body th,.article-body td{padding:10px 12px;border-bottom:1px solid rgba(10,10,10,.08);vertical-align:top}
+.article-body td:nth-child(3){font-weight:700;color:var(--black);white-space:nowrap}
+@media(max-width:600px){.article-body table{font-size:13.5px}.article-body th,.article-body td{padding:8px 6px}}
 .article-cta{margin:48px 0 8px;padding:32px;background:linear-gradient(135deg,#0d1f5c 0%,#1438cc 100%);color:#fff}
 .article-cta-title{font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:1px;line-height:1;margin-bottom:10px}
 .article-cta p{color:rgba(255,255,255,.78);font-size:15px;margin-bottom:20px}

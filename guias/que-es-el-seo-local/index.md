@@ -47,6 +47,8 @@ Los cambios en tu perfil de Google se notan en semanas. El resto (reseñas, menc
 - Una página web sin la ciudad ni los servicios escritos.
 - Comprar reseñas: Google las detecta y te castiga.
 
+Tenemos páginas dedicadas para negocios de [Miami](/diseno-web/miami/), [Orlando](/diseno-web/orlando/), [Tampa](/diseno-web/tampa/), [Fort Myers](/diseno-web/fort-myers/), [Houston](/diseno-web/houston/) y [Dallas](/diseno-web/dallas/), entre otras.
+
 ## ¿Quieres saber cómo estás hoy?
 
 Con nuestra [auditoría gratis](/auditoria-gratis/) revisamos tu perfil de Google, tu página y tus reseñas, y te decimos qué te está frenando. Si necesitas una página optimizada para tu ciudad, mira nuestros [planes de diseño web](/diseno-web/).

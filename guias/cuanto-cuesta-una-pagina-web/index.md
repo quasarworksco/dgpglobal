@@ -12,6 +12,8 @@ lead: "Lo que realmente hace subir o bajar el precio de una página web, y cómo
 
 "¿Cuánto me cobras por una página web?" es la pregunta que más recibimos. La respuesta honesta es: **depende de lo que tu negocio necesita**. Una página puede costar poco o mucho según unos pocos factores, y conocerlos te ayuda a comparar presupuestos sin que te vendan cosas que no necesitas.
 
+> **Respuesta corta:** en Estados Unidos, una página web para un negocio pequeño suele costar entre unos cientos y algunos miles de dólares, según el tipo de sitio. En DGP Global Group una landing page profesional cuesta desde **$280**, un sitio de hasta 5 páginas desde **$455** y un sitio Premium con catálogo o reservas desde **$950**, con pago único.
+
 ## 1. El tipo de sitio
 
 Es lo que más influye en el precio:
@@ -52,4 +54,14 @@ Hay dos modelos: pagas una sola vez por el diseño, o pagas una cuota mensual qu
 
 ## ¿Y en DGP Global Group?
 
-Trabajamos con pago único y tres planes: Básico (landing page), Estándar (hasta 5 páginas) y Premium (catálogo o reservas). Puedes ver un estimado al instante con el **cotizador rápido**, revisar los [planes de diseño web](/diseno-web/) o [pedir una auditoría gratis](/auditoria-gratis/) si ya tienes página y quieres saber si vale la pena mejorarla.
+Trabajamos con pago único. Estos son nuestros precios actuales:
+
+| Plan | Qué incluye | Precio | Entrega |
+|---|---|---|---|
+| Básico | Landing page de una sección + código QR | desde $280 | 24–48 horas |
+| Estándar | Hasta 5 páginas, WhatsApp y formulario | desde $455 | 2–3 días |
+| Premium | Catálogo o reservas, SEO y Google Analytics, 12 meses de hosting | desde $950 | 4–5 días |
+| Rediseño landing page | Tu página actual, nueva, + 1 mes de hosting gratis | $185 | 24–48 horas |
+| Rediseño sitio completo | Todo tu sitio, nuevo, + 1 mes de hosting gratis | $350 | 2–3 días |
+
+El hosting, cuando no está incluido, cuesta desde $25 al mes o $145 al año. Todos los planes incluyen un dominio gratis del tipo tunegocio.dgp-link.com. Puedes ver un estimado al instante con el **cotizador rápido**, revisar los [planes de diseño web](/diseno-web/) o [pedir una auditoría gratis](/auditoria-gratis/) si ya tienes página y quieres saber si vale la pena mejorarla.

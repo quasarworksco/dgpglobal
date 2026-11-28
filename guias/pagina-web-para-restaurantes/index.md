@@ -54,6 +54,8 @@ Si haces catering, eventos privados o tienes especiales de la semana, dales su p
 
 Tu perfil de Google Business debe enlazar a tu página y tener el mismo horario y teléfono. Lee nuestra guía [cómo aparecer en Google Maps](/guias/como-aparecer-en-google-maps/).
 
+¿Tu restaurante está en una de estas ciudades? Mira nuestras páginas para [restaurantes en Miami](/diseno-web/restaurantes-miami/), [restaurantes en Orlando](/diseno-web/restaurantes-orlando/) y [restaurantes en Houston](/diseno-web/restaurantes-houston/).
+
 ## ¿Abriste un restaurante hace poco?
 
 Te hacemos una página con menú, pedidos por WhatsApp y ubicación, lista en 24 horas y en dos idiomas. Mira nuestros [planes de diseño web](/diseno-web/) o [pide una auditoría gratis](/auditoria-gratis/) si ya tienes página.

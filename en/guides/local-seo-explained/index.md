@@ -47,6 +47,8 @@ Changes to your Google profile show up within weeks. Everything else (reviews, m
 - A website that doesn't mention your city or your services.
 - Buying reviews: Google detects them and penalizes you.
 
+We have dedicated pages for businesses in [Miami](/en/web-design/miami/), [Orlando](/en/web-design/orlando/), [Tampa](/en/web-design/tampa/), [Fort Myers](/en/web-design/fort-myers/), [Houston](/en/web-design/houston/) and [Dallas](/en/web-design/dallas/), among others.
+
 ## Want to know where you stand today?
 
 With our [free audit](/en/free-audit/) we review your Google profile, your website and your reviews, and tell you what's holding you back. If you need a website optimized for your city, see our [web design plans](/en/web-design/).

@@ -5,7 +5,7 @@
 <div class="section">
   <div class="reveal">
     <div class="sec-eyebrow">{% if page.lang == 'en' %}Why it matters here{% else %}Lo que importa aquí{% endif %}</div>
-    <h2 class="sec-title">{% if page.ref == 'city_usa' %}{% if page.lang == 'en' %}A WEBSITE THAT WORKS <span class="accent">IN ANY STATE</span>{% else %}UNA PÁGINA QUE FUNCIONA <span class="accent">EN CUALQUIER ESTADO</span>{% endif %}{% else %}{% if page.lang == 'en' %}WHAT A WEBSITE IN <span class="accent">{{ t.name | upcase }}</span> NEEDS{% else %}LO QUE NECESITA UNA WEB EN <span class="accent">{{ t.name | upcase }}</span>{% endif %}{% endif %}</h2>
+    <h2 class="sec-title">{% if page.ref == 'city_usa' %}{% if page.lang == 'en' %}A WEBSITE THAT WORKS <span class="accent">IN ANY STATE</span>{% else %}UNA PÁGINA QUE FUNCIONA <span class="accent">EN CUALQUIER ESTADO</span>{% endif %}{% elsif d.combo %}{% if page.lang == 'en' %}WHAT A WEBSITE FOR <span class="accent">{{ t.name | upcase }}</span> NEEDS{% else %}LO QUE NECESITA UNA WEB PARA <span class="accent">{{ t.name | upcase }}</span>{% endif %}{% else %}{% if page.lang == 'en' %}WHAT A WEBSITE IN <span class="accent">{{ t.name | upcase }}</span> NEEDS{% else %}LO QUE NECESITA UNA WEB EN <span class="accent">{{ t.name | upcase }}</span>{% endif %}{% endif %}</h2>
   </div>
   <div class="feat-grid">
     {% for n in t.points %}
