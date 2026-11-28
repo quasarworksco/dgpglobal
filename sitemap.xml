@@ -11,9 +11,4 @@ layout: null
     <lastmod>{{ site.time | date: '%Y-%m-%d' }}</lastmod>
     <priority>{% if pair[0] == 'home' %}1.0{% else %}0.8{% endif %}</priority>
   </url>
-{% endfor %}{% endunless %}{% endfor %}  <url>
-    <loc>{{ site.url }}/empleo.html</loc>
-    <lastmod>{{ site.time | date: '%Y-%m-%d' }}</lastmod>
-    <priority>0.5</priority>
-  </url>
-</urlset>
+{% endfor %}{% endunless %}{% endfor %}</urlset>
