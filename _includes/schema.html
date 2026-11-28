@@ -8,7 +8,7 @@
       "@id": "https://dgpglobalgroup.com/#business",
       "name": "DGP Global Group",
       "alternateName": ["DGP Group USA", "DGP Global"],
-      "description": "Bilingual web design and digital marketing agency in Florida. Specialists in professional websites, graphic design, social media management, branding packages and custom systems for small businesses. Serving clients since 2019.",
+      "description": "Bilingual web design and digital marketing agency based in Florida, serving small businesses in Florida, Texas and across the United States. Professional websites delivered in 24 hours, branding packages, social media and custom systems. Serving clients since 2019.",
       "slogan": "We grow your business online.",
       "foundingDate": "2019",
       "founder": {
@@ -21,8 +21,12 @@
       },
       "knowsLanguage": ["es", "en"],
       "url": "https://dgpglobalgroup.com",
-      "telephone": "+12398231738",
+      "telephone": "+19453022923",
       "email": "info@dgpglobalgroup.com",
+      "contactPoint": [
+        {"@type": "ContactPoint", "contactType": "sales", "telephone": "+19453022923", "areaServed": "US", "availableLanguage": ["Spanish", "English"]},
+        {"@type": "ContactPoint", "contactType": "customer support", "telephone": "+12398231738", "url": "https://wa.me/12398231738", "areaServed": "US", "availableLanguage": ["Spanish", "English"], "description": "WhatsApp"}
+      ],
       "logo": {
         "@type": "ImageObject",
         "@id": "https://dgpglobalgroup.com/#logo",
@@ -38,12 +42,9 @@
         "addressRegion": "FL",
         "addressCountry": "US"
       },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 26.1420,
-        "longitude": -81.7948
-      },
       "areaServed": [
+        {"@type": "State", "name": "Florida"},
+        {"@type": "State", "name": "Texas"},
         {"@type": "Country", "name": "United States"},
         {"@type": "Country", "name": "Spain"},
         {"@type": "Country", "name": "Germany"},
@@ -114,6 +115,24 @@
           },
           {
             "@type": "Offer",
+            "itemOffered": {"@type": "Service", "name": "Paquete Negocio Nuevo", "description": "Logo, manual de marca, sitio web, perfil de Google Maps, Instagram, 15 flyers y tarjeta de presentación"},
+            "price": "750",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {"@type": "Service", "name": "Rediseño Web - Landing Page", "description": "Rediseño de una página web existente, con 1 mes de hosting gratis"},
+            "price": "185",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {"@type": "Service", "name": "Rediseño Web - Sitio Completo", "description": "Rediseño de un sitio web completo existente, con 1 mes de hosting gratis"},
+            "price": "350",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
             "itemOffered": {"@type": "Service", "name": "Sistemas Personalizados de Gestión y Administración", "description": "Software a medida: CRM, paneles de administración, sistemas de inventario, gestión de proyectos y más."}
           }
         ]
@@ -131,7 +150,7 @@
 }
 </script>
 {% endif %}
-{% assign d = site.data.content[page.ref] %}{% assign L = page.lang %}
+{% assign d = site.data.content[page.ref] %}{% assign L = page.lang %}{% assign rt = site.data.routes[page.ref] %}{% assign cref = page.ref %}{% if rt.combo %}{% assign cref = rt.cityref %}{% endif %}{% assign cd = site.data.content[cref] %}{% assign estado = 'Florida' %}{% if cref == 'city_houston' or cref == 'city_dallas' %}{% assign estado = 'Texas' %}{% endif %}
 {% if d.service %}
 <script type="application/ld+json">
 {
@@ -142,7 +161,7 @@
   "description": {{ page.description | jsonify }},
   "url": "{{ site.url }}{{ page.url }}",
   "inLanguage": "{{ L }}",
-  "areaServed": [{% if d.city and page.ref != 'city_usa' and page.ref != 'city_florida' %}{"@type": "City", "name": {{ d.en.name | jsonify }}},{% for ar in d.areas %}{"@type": "Place", "name": {{ ar | jsonify }}},{% endfor %}{% endif %}{"@type": "State", "name": "Florida"}, {"@type": "Country", "name": "United States"}],
+  "areaServed": [{% if cd.city and cref != 'city_usa' and cref != 'city_florida' %}{"@type": "City", "name": {{ cd.en.name | jsonify }}},{% for ar in d.areas %}{"@type": "Place", "name": {{ ar | jsonify }}},{% endfor %}{"@type": "State", "name": "{{ estado }}"}{% else %}{"@type": "State", "name": "Florida"}, {"@type": "State", "name": "Texas"}{% endif %}, {"@type": "Country", "name": "United States"}],
   "availableLanguage": ["es", "en"],{% if d.service.price %}
   "offers": {"@type": "Offer", "price": "{{ d.service.price }}", "priceCurrency": "USD", "url": "{{ site.url }}{{ page.url }}"},{% endif %}
   "provider": {
@@ -150,8 +169,26 @@
     "@id": "https://dgpglobalgroup.com/#business",
     "name": "DGP Global Group",
     "url": "https://dgpglobalgroup.com",
-    "telephone": "+12398231738"
+    "telephone": "+19453022923"
   }
+}
+</script>
+{% endif %}
+{% if page.ref == 'packages' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "OfferCatalog",
+  "name": {% if L == 'en' %}"DGP Global Group packages"{% else %}"Paquetes de DGP Global Group"{% endif %},
+  "url": "{{ site.url }}{{ page.url }}",
+  "itemListElement": [
+    {"@type": "Offer", "price": "320", "priceCurrency": "USD", "url": "{{ site.url }}{{ page.url }}", "itemOffered": {"@type": "Service", "name": {% if L == 'en' %}"Basic Package"{% else %}"Paquete Básico"{% endif %}, "description": {% if L == 'en' %}"Logo, brand guidelines, social media review, 1,000 followers and business card"{% else %}"Logo, manual de marca, revisión de redes, 1,000 seguidores y tarjeta de presentación"{% endif %}}},
+    {"@type": "Offer", "price": "480", "priceCurrency": "USD", "url": "{{ site.url }}{{ page.url }}", "itemOffered": {"@type": "Service", "name": {% if L == 'en' %}"Intermediate Package"{% else %}"Paquete Intermedio"{% endif %}, "description": {% if L == 'en' %}"Logo, brand guidelines, social media review, 3,000 followers, 10 posts and business card"{% else %}"Logo, manual de marca, revisión de redes, 3,000 seguidores, 10 posts y tarjeta"{% endif %}}},
+    {"@type": "Offer", "price": "840", "priceCurrency": "USD", "url": "{{ site.url }}{{ page.url }}", "itemOffered": {"@type": "Service", "name": {% if L == 'en' %}"Advanced Package"{% else %}"Paquete Avanzado"{% endif %}, "description": {% if L == 'en' %}"Full brand, 5,000 followers, 10 posts, one-page website and CRM panel"{% else %}"Marca completa, 5,000 seguidores, 10 posts, web One Page y panel con CRM"{% endif %}}},
+    {"@type": "Offer", "price": "750", "priceCurrency": "USD", "url": "{{ site.url }}{{ page.url }}", "itemOffered": {"@type": "Service", "name": {% if L == 'en' %}"New Business Package"{% else %}"Paquete Negocio Nuevo"{% endif %}, "description": {% if L == 'en' %}"Logo, brand guidelines, website, Google Maps, Instagram, 15 flyers and business card"{% else %}"Logo, manual de marca, sitio web, Google Maps, Instagram, 15 flyers y tarjeta de presentación"{% endif %}}},
+    {"@type": "Offer", "price": "185", "priceCurrency": "USD", "url": "{{ site.url }}{{ page.url }}", "itemOffered": {"@type": "Service", "name": {% if L == 'en' %}"Landing Page Redesign"{% else %}"Rediseño Landing Page"{% endif %}, "description": {% if L == 'en' %}"Redesign of your current page with 1 free month of hosting"{% else %}"Rediseño de tu página actual con 1 mes de hosting gratis"{% endif %}}},
+    {"@type": "Offer", "price": "350", "priceCurrency": "USD", "url": "{{ site.url }}{{ page.url }}", "itemOffered": {"@type": "Service", "name": {% if L == 'en' %}"Full Site Redesign"{% else %}"Rediseño Sitio Completo"{% endif %}, "description": {% if L == 'en' %}"Redesign of your whole site with 1 free month of hosting"{% else %}"Rediseño de todo tu sitio con 1 mes de hosting gratis"{% endif %}}}
+  ]
 }
 </script>
 {% endif %}
@@ -167,7 +204,7 @@
   "dateModified": "{{ page.last_modified | default: page.date | date_to_xmlschema }}",
   "mainEntityOfPage": "{{ site.url }}{{ page.url }}",
   "image": "{{ site.url }}/assets/og/{{ page.ref }}-{{ page.lang }}.jpg",
-  "author": {"@type": "Organization", "name": "DGP Global Group", "url": "https://dgpglobalgroup.com"},
+  "author": {"@type": "Person", "@id": "https://dgpglobalgroup.com/#founder", "name": "Paúl Andrés Espina", "jobTitle": "Founder & CEO", "worksFor": {"@type": "Organization", "@id": "https://dgpglobalgroup.com/#business", "name": "DGP Global Group"}},
   "publisher": {"@type": "Organization", "name": "DGP Global Group", "logo": {"@type": "ImageObject", "url": "https://dgpglobalgroup.com/assets/img/logo-512.png"}}
 }
 </script>
@@ -189,7 +226,9 @@
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "{% if L == 'en' %}Home{% else %}Inicio{% endif %}", "item": "{{ site.url }}{{ site.data.routes.home[L] }}"},
-    {"@type": "ListItem", "position": 2, "name": {% if L == 'en' %}{{ d.crumb_en | jsonify }}{% else %}{{ d.crumb_es | jsonify }}{% endif %}, "item": "{{ site.url }}{{ page.url }}"}
+{% assign pos = 2 %}{% if rt.city or rt.combo or rt.industry %}    {"@type": "ListItem", "position": 2, "name": "{% if L == 'en' %}Web design{% else %}Diseño web{% endif %}", "item": "{{ site.url }}{{ site.data.routes.web[L] }}"},
+{% assign pos = 3 %}{% endif %}{% if rt.combo %}{% assign rc = site.data.routes[rt.cityref] %}    {"@type": "ListItem", "position": 3, "name": {% if L == 'en' %}{{ cd.crumb_en | jsonify }}{% else %}{{ cd.crumb_es | jsonify }}{% endif %}, "item": "{{ site.url }}{{ rc[L] }}"},
+{% assign pos = 4 %}{% endif %}    {"@type": "ListItem", "position": {{ pos }}, "name": {% if L == 'en' %}{{ d.crumb_en | jsonify }}{% else %}{{ d.crumb_es | jsonify }}{% endif %}, "item": "{{ site.url }}{{ page.url }}"}
   ]
 }
 </script>
