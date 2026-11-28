@@ -2034,3 +2034,4 @@ body.home #portafolio{padding-top:64px}
 .city-local p{font-size:16px;line-height:1.75;color:#2b2f3a;margin:0 0 16px}.city-local p:last-child{margin-bottom:0}
 .about-mono{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--blue-s));color:#fff;font:400 40px/1 'Bebas Neue',sans-serif;letter-spacing:1px;margin-bottom:22px;box-shadow:0 18px 40px -16px rgba(20,56,204,.55)}
 .about-sign{margin-top:22px;font-weight:700;color:var(--black);font-size:16px;line-height:1.4}.about-sign span{font-weight:500;color:var(--muted);font-size:14px}
+.city-local .about-quote{margin-top:26px;padding:18px 22px;border-left:3px solid var(--blue);background:rgba(20,56,204,.05);border-radius:0 12px 12px 0;font-size:17px;line-height:1.65;font-style:italic;color:var(--black)}
