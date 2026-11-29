@@ -782,6 +782,10 @@ def enriquecer(p):
 def main():
     global TOKEN
     TOKEN = oidc()
+    if os.environ.get('DIAG', '').startswith('plan-'):
+        # Cargar un plan nuevo de publicaciones de DGP (diag = plan-xxx.json)
+        print(json.dumps(bot({'accion': 'plan', 'archivo': os.environ['DIAG']}), indent=1, ensure_ascii=False))
+        return
     if os.environ.get('DIAG'):
         print(json.dumps(bot({'accion': 'diag', 'forzar': os.environ.get('DIAG') == 'forzar'}), indent=1, ensure_ascii=False))
         return
