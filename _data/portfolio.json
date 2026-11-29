@@ -254,5 +254,23 @@
     "desc_en": "Bilingual website for a network infrastructure company: fiber optics, Cat6/Cat6A structured cabling, data centers, security cameras and business Wi‑Fi. Dark tech design, services with their specialties, a 5-step work process and direct WhatsApp quotes.",
     "url": "https://jfnetworksolutions.com/",
     "slug": "jf-network-solutions"
+  },
+  {
+    "num": "15",
+    "title": "ALL IN ONE PROFESSIONAL SERVICES",
+    "tags_es": [
+      "Contabilidad e Impuestos",
+      "Bilingüe",
+      "Texas"
+    ],
+    "tags_en": [
+      "Accounting & Tax",
+      "Bilingual",
+      "Texas"
+    ],
+    "desc_es": "Sitio bilingüe para una firma de contabilidad e impuestos en Richmond, Texas. Diseño editorial con fotografía real y animaciones suaves: contabilidad, preparación de impuestos, payroll, sales tax, ITIN, impuestos internacionales, registro y cierre de empresas y notaría, con formulario que preselecciona el servicio.",
+    "desc_en": "Bilingual website for an accounting and tax firm in Richmond, Texas. Editorial design with real photography and smooth animations: bookkeeping, tax preparation, payroll, sales tax, ITIN, international tax, company formation and dissolution, and notary services, with a form that preselects the service.",
+    "url": "https://www.allinoneadvisor.net/",
+    "slug": "all-in-one-professional-services"
   }
 ]
