@@ -323,7 +323,7 @@ body.en .opt-es{display:none}body.en .opt-en{display:block}
 .urgency-spots{font-family:'Bebas Neue',sans-serif;font-size:16px;letter-spacing:1px}
 
 /* EXIT POPUP */
-#exit-popup{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:9999;display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(4px)}
+#exit-popup{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:9999;display:none;align-items:center;justify-content:center;padding:20px}
 #exit-popup.show{display:flex;animation:epFadeIn .3s ease}
 @keyframes epFadeIn{from{opacity:0}to{opacity:1}}
 .exit-card{background:#fff;max-width:480px;width:100%;padding:48px 40px;position:relative;text-align:center;animation:epSlideUp .35s cubic-bezier(.34,1.56,.64,1)}
@@ -370,8 +370,9 @@ body.en .opt-es{display:none}body.en .opt-en{display:block}
 @media(max-width:480px){.tools-section{padding:40px 0}}
 
 /* QUOTE CALCULATOR MODAL */
-#quote-modal{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:9998;display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(6px)}
-#quote-modal.show{display:flex;animation:epFadeIn .3s ease}
+#quote-modal{position:fixed;inset:0;background:rgba(8,12,28,.7);z-index:9998;display:none;align-items:center;justify-content:center;padding:20px}
+#quote-modal.show{display:flex;animation:epFadeIn .16s ease-out}
+#quote-modal.show .quote-card{animation:modalPop .22s cubic-bezier(.23,1,.32,1)}
 .quote-card{background:#fff;width:100%;max-width:560px;max-height:90vh;overflow-y:auto;position:relative}
 .quote-header{background:var(--black);padding:24px 28px;display:flex;align-items:center;justify-content:space-between}
 .quote-header-title{font-family:'Bebas Neue',sans-serif;font-size:22px;color:#fff;letter-spacing:2px}
@@ -469,9 +470,11 @@ body.en .opt-es{display:none}body.en .opt-en{display:block}
 /* CONTACT MODAL */
 #contactModal{display:none;position:fixed;inset:0;z-index:5000;align-items:center;justify-content:center;padding:20px}
 #contactModal.open{display:flex}
-.modal-backdrop{position:absolute;inset:0;background:rgba(10,10,10,.55);backdrop-filter:blur(6px)}
-.modal-box{position:relative;background:#fff;border:1px solid var(--border);width:100%;max-width:440px;padding:44px 40px 36px;box-shadow:0 24px 80px rgba(0,0,0,.18);animation:modalPop .35s cubic-bezier(.34,1.56,.64,1)}
-@keyframes modalPop{from{opacity:0;transform:translateY(24px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+.modal-backdrop{position:absolute;inset:0;background:rgba(8,12,28,.62);animation:epFadeIn .16s ease-out}
+.modal-box{position:relative;background:#fff;border:1px solid var(--border);width:100%;max-width:440px;padding:44px 40px 36px;box-shadow:0 24px 80px rgba(0,0,0,.18);animation:modalPop .22s cubic-bezier(.23,1,.32,1)}
+@keyframes modalPop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
+#heroFormModal{animation:epFadeIn .16s ease-out}
+@media(prefers-reduced-motion:reduce){#quote-modal.show,#quote-modal.show .quote-card,.modal-backdrop,.modal-box,#heroFormModal{animation:none!important}}
 .modal-close{position:absolute;top:16px;right:20px;background:none;border:none;font-size:20px;color:var(--soft);cursor:pointer;line-height:1;padding:4px;transition:color .2s}
 .modal-close:hover{color:var(--black)}
 .modal-eyebrow{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--blue);font-weight:500;margin-bottom:10px;display:flex;align-items:center;gap:7px}
@@ -517,7 +520,7 @@ body.en .opt-es{display:none}body.en .opt-en{display:block}
 
 .nav-drawer{position:fixed;top:0;right:0;height:100%;width:280px;background:#fff;z-index:1050;transform:translateX(100%);transition:transform .4s cubic-bezier(.22,1,.36,1);box-shadow:-12px 0 48px rgba(0,0,0,.12);display:flex !important;flex-direction:column;padding:70px 0 40px;justify-content:flex-start !important;align-items:stretch !important}
 .nav-drawer.open{transform:translateX(0)}
-.drawer-overlay{position:fixed;inset:0;background:rgba(0,0,0,.3);z-index:1040;opacity:0;pointer-events:none;transition:opacity .3s;backdrop-filter:blur(2px)}
+.drawer-overlay{position:fixed;inset:0;background:rgba(0,0,0,.3);z-index:1040;opacity:0;pointer-events:none;transition:opacity .2s}
 .drawer-overlay.open{opacity:1;pointer-events:all}
 .drawer-logo{padding:0 28px 28px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px;font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:3px;color:var(--black)}
 .drawer-logo img{width:32px;height:32px;object-fit:contain;border-radius:4px}
@@ -1131,7 +1134,7 @@ nav{animation-delay:0s!important;animation-duration:.4s!important}
 .tools-eyebrow{color:rgba(255,255,255,.62)}
 
 /* Exit popup v2: dark, direct, high-contrast */
-#exit-popup{background:rgba(5,11,36,.72);backdrop-filter:blur(6px)}
+#exit-popup{background:rgba(5,11,36,.78)}
 .exit-card{max-width:500px;padding:44px 40px 30px;text-align:left;color:#fff;background:linear-gradient(145deg,#050b24 0%,#0d1f5c 55%,#1438cc 100%);border:1px solid rgba(255,255,255,.12);box-shadow:0 40px 90px -20px rgba(0,0,0,.6);overflow:hidden}
 .exit-card::before{content:'';position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,.08) 1px,transparent 1px);background-size:24px 24px;pointer-events:none}
 .exit-card>*{position:relative}
@@ -1491,7 +1494,7 @@ nav{padding:18px 52px}
 .rev-band .card .panel-head:hover{background:rgba(20,56,204,.04)}
 
 /* ═══════════ Popup de salida (rediseño) ═══════════ */
-#exit-popup{background:rgba(6,11,31,.6)!important;backdrop-filter:blur(10px) saturate(1.2)!important}
+#exit-popup{background:rgba(6,11,31,.78)!important}
 #exit-popup.show{animation:epFadeIn .35s ease}
 .exit-card.xp{max-width:860px!important;padding:0!important;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);text-align:left;background:#fff!important;color:var(--black)!important;border:0!important;border-radius:28px;overflow:hidden;box-shadow:0 50px 120px -30px rgba(6,11,31,.6)!important;animation:xpIn .55s cubic-bezier(.22,1,.36,1)}
 .exit-card.xp::before{display:none}
