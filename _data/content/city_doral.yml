@@ -1,0 +1,94 @@
+crumb_es: Diseño web en Doral
+crumb_en: Web design in Doral
+service:
+  name_es: Diseño web en Doral
+  name_en: Web design in Doral
+  type: Web design
+hero:
+  bg_word: DORAL
+  eyebrow_es: Diseño web · Doral
+  eyebrow_en: Web design · Doral
+  title_es: PÁGINAS WEB EN<span class="accent">DORAL</span>
+  title_en: WEB DESIGN IN<span class="accent">DORAL</span>
+  sub_es: Doral es el centro de negocios de Miami-Dade, con una comunidad latina emprendedora. Hacemos páginas web bilingües para empresas de Doral, listas en 24 horas y con pago único.
+  sub_en: Doral is Miami-Dade's business hub, with an entrepreneurial Latino community. We build bilingual websites for Doral companies, ready in 24 hours with a one-time payment.
+  chips:
+  - icon: fa-solid fa-bolt
+    es: Lista en 24 horas
+    en: Ready in 24 hours
+  - icon: fa-solid fa-language
+    es: Español e inglés
+    en: Spanish & English
+  - icon: fa-solid fa-receipt
+    es: Pago único
+    en: One-time payment
+faq:
+- q_es: Mi empresa hace importación, exportación o envíos. ¿Pueden presentar eso en la página?
+  a_es: Sí. Organizamos tus servicios por tipo de carga o destino, explicamos los pasos y agregamos un formulario de cotización para que el cliente llegue con los datos que necesitas.
+  q_en: My company does import, export or freight. Can you present that on the site?
+  a_en: Yes. We organize your services by cargo type or destination, explain the steps and add a quote form so customers arrive with the details you need.
+- q_es: ¿Me cobran una mensualidad por la página?
+  a_es: No. La página es de pago único, desde $280. El hosting va aparte desde $25 al mes o $145 al año, y el plan Premium ya trae 12 meses incluidos.
+  q_en: Do you charge a monthly fee for the website?
+  a_en: No. The website is a one-time payment, from $280. Hosting is separate from $25 a month or $145 a year, and the Premium plan already includes 12 months.
+- q_es: ¿Cuánto tarda mi página web?
+  a_es: La tenemos lista para revisar en 24 horas desde que recibimos tu información. Tú la revisas, hacemos tus cambios y la publicamos.
+  q_en: How long does my website take?
+  a_en: It is ready to review 24 hours after we receive your information. You review it, we make your changes and we publish it.
+- q_es: ¿Podemos reunirnos en persona?
+  a_es: 'Trabajamos 100% en línea desde Florida: nos reunimos por videollamada o WhatsApp y te entregamos todo a distancia.'
+  q_en: Can we meet in person?
+  a_en: 'We work 100% online from Florida: we meet by video call or WhatsApp and deliver everything remotely.'
+- q_es: Acabo de abrir mi LLC en Doral. ¿Me ayudan con todo lo digital?
+  a_es: Sí. Con el Paquete Negocio Nuevo tienes logo, manual de marca, página web, perfil de Google Maps, Instagram configurado, flyers y tarjetas, en un solo pago de $750.
+  q_en: I just opened my LLC in Doral. Can you help with everything digital?
+  a_en: Yes. With the New Business Package you get a logo, brand guidelines, website, Google Maps profile, Instagram setup, flyers and business cards, in a single $750 payment.
+projects:
+- pina-water-system
+- smelling-clean
+areas:
+- Doral
+- Sweetwater
+- Medley
+- Miami Springs
+- Fontainebleau
+- Virginia Gardens
+- Miami-Dade
+city: true
+es:
+  name: Doral
+  points:
+  - icon: fa-solid fa-briefcase
+    title: IMAGEN DE EMPRESA
+    desc: Páginas serias para empresas que venden a otras empresas, con servicios claros y un formulario de cotización.
+  - icon: fa-solid fa-language
+    title: ESPAÑOL E INGLÉS
+    desc: Tus clientes y proveedores hablan los dos idiomas. Tu página también.
+  - icon: fa-brands fa-whatsapp
+    title: RESPUESTA RÁPIDA
+    desc: Botón de WhatsApp y llamada en un toque, para no perder clientes que comparan varias opciones.
+en:
+  name: Doral
+  points:
+  - icon: fa-solid fa-briefcase
+    title: A COMPANY IMAGE
+    desc: Serious websites for companies that sell to other companies, with clear services and a quote form.
+  - icon: fa-solid fa-language
+    title: SPANISH AND ENGLISH
+    desc: Your customers and suppliers speak both languages. So does your site.
+  - icon: fa-brands fa-whatsapp
+    title: FAST REPLIES
+    desc: One-tap WhatsApp and call buttons, so you do not lose customers comparing several options.
+local:
+  es:
+    title: Doral, donde se hacen negocios en dos idiomas
+    paras:
+    - 'Doral es una de las ciudades con más actividad comercial del sur de Florida. Al lado del Aeropuerto Internacional de Miami, concentra almacenes, empresas de logística y carga, importadores, distribuidores y oficinas corporativas que trabajan con toda Latinoamérica. Su comunidad venezolana es una de las más grandes del país, junto a colombianos, cubanos y argentinos, y muchos llegaron a emprender: restaurantes de arepas y parrillas, panaderías, clínicas, academias, contadores, agencias de seguros y bienes raíces.'
+    - 'En Doral muchos negocios venden a otras empresas, y ahí la página web pesa todavía más: el comprador revisa tu sitio antes de pedir una cotización y lo compara con otros dos o tres. Necesita ver qué haces, para quién, desde cuándo y cómo contactarte. Para los negocios de cara al público, como restaurantes o servicios, lo importante es aparecer en Google cuando alguien busca cerca de CityPlace, Downtown Doral o el Dolphin Mall, y que la página se vea bien en el celular.'
+    - Trabajamos contigo por videollamada o WhatsApp, en español o en inglés. Nos mandas tu logo, fotos y servicios, y en 24 horas tienes la página lista para revisar. Pagas una sola vez, sin mensualidades por la página.
+  en:
+    title: Doral, where business happens in two languages
+    paras:
+    - 'Doral is one of the busiest commercial cities in South Florida. Next to Miami International Airport, it is home to warehouses, logistics and freight companies, importers, distributors and corporate offices that work with all of Latin America. Its Venezuelan community is one of the largest in the country, alongside Colombians, Cubans and Argentinians, and many came here to start businesses: arepa and grill restaurants, bakeries, clinics, academies, accountants, insurance and real estate agencies.'
+    - 'Many Doral businesses sell to other companies, which makes the website even more important: buyers check your site before requesting a quote and compare it with two or three others. They need to see what you do, for whom, for how long and how to reach you. For customer-facing businesses like restaurants or services, what matters is showing up on Google when someone searches near CityPlace, Downtown Doral or Dolphin Mall, and looking good on a phone.'
+    - We work with you by video call or WhatsApp, in Spanish or English. You send us your logo, photos and services, and in 24 hours your site is ready to review. You pay once, with no monthly fee for the website.

@@ -150,7 +150,7 @@
 }
 </script>
 {% endif %}
-{% assign d = site.data.content[page.ref] %}{% assign L = page.lang %}{% assign rt = site.data.routes[page.ref] %}{% assign cref = page.ref %}{% if rt.combo %}{% assign cref = rt.cityref %}{% endif %}{% assign cd = site.data.content[cref] %}{% assign estado = 'Florida' %}{% if cref == 'city_houston' or cref == 'city_dallas' %}{% assign estado = 'Texas' %}{% endif %}
+{% assign d = site.data.content[page.ref] %}{% assign L = page.lang %}{% assign rt = site.data.routes[page.ref] %}{% assign cref = page.ref %}{% if rt.combo %}{% assign cref = rt.cityref %}{% endif %}{% assign cd = site.data.content[cref] %}{% assign estado = 'Florida' %}{% if cref == 'city_houston' or cref == 'city_dallas' or cref == 'city_sanantonio' %}{% assign estado = 'Texas' %}{% endif %}
 {% if d.service %}
 <script type="application/ld+json">
 {

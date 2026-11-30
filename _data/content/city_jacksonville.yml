@@ -1,0 +1,94 @@
+crumb_es: Diseño web en Jacksonville
+crumb_en: Web design in Jacksonville
+service:
+  name_es: Diseño web en Jacksonville
+  name_en: Web design in Jacksonville
+  type: Web design
+hero:
+  bg_word: JAX
+  eyebrow_es: Diseño web · Jacksonville
+  eyebrow_en: Web design · Jacksonville
+  title_es: PÁGINAS WEB EN<span class="accent">JACKSONVILLE</span>
+  title_en: WEB DESIGN IN<span class="accent">JACKSONVILLE</span>
+  sub_es: Jacksonville es la ciudad más grande de Florida y su comunidad latina no deja de crecer. Hacemos páginas web bilingües para negocios de Jacksonville, listas en 24 horas y con pago único.
+  sub_en: Jacksonville is Florida's largest city and its Latino community keeps growing. We build bilingual websites for Jacksonville businesses, ready in 24 hours with a one-time payment.
+  chips:
+  - icon: fa-solid fa-bolt
+    es: Lista en 24 horas
+    en: Ready in 24 hours
+  - icon: fa-solid fa-language
+    es: Español e inglés
+    en: Spanish & English
+  - icon: fa-solid fa-receipt
+    es: Pago único
+    en: One-time payment
+faq:
+- q_es: Mis clientes en Jacksonville hablan sobre todo inglés. ¿Me conviene una página bilingüe?
+  a_es: Sí. La versión en inglés te abre el mercado principal de la ciudad, y la versión en español te diferencia con la comunidad latina, que te va a preferir por atenderla en su idioma.
+  q_en: Most of my Jacksonville customers speak English. Is a bilingual site worth it?
+  a_en: Yes. The English version opens the city's main market, and the Spanish version sets you apart with the Latino community, who will prefer you for serving them in their language.
+- q_es: Jacksonville es muy grande. ¿Cómo hago para que me encuentren en mi zona?
+  a_es: Indicamos en la página las zonas que cubres, como Southside, Arlington, Westside u Orange Park, y conectamos todo con tu perfil de Google Maps para que te muestre a clientes cercanos.
+  q_en: Jacksonville is huge. How do people in my area find me?
+  a_en: We list the areas you cover, like Southside, Arlington, Westside or Orange Park, on your site and connect everything to your Google Maps profile so it shows you to nearby customers.
+- q_es: ¿Cuánto tarda mi página web?
+  a_es: La tenemos lista para revisar en 24 horas desde que recibimos tu información. Tú la revisas, hacemos tus cambios y la publicamos.
+  q_en: How long does my website take?
+  a_en: It is ready to review 24 hours after we receive your information. You review it, we make your changes and we publish it.
+- q_es: Soy militar o familiar de militar y quiero emprender. ¿Me ayudan?
+  a_es: Claro. Muchos negocios de Jacksonville nacen alrededor de sus bases. Te ayudamos con la página, el logo y tu perfil de Google para que empieces con buena imagen.
+  q_en: I am a service member or military spouse starting a business. Can you help?
+  a_en: Of course. Many Jacksonville businesses start around its bases. We help with your website, logo and Google profile so you start with a professional image.
+- q_es: ¿Me cobran una mensualidad por la página?
+  a_es: No. La página es de pago único, desde $280. El hosting va aparte desde $25 al mes o $145 al año, y el plan Premium ya trae 12 meses incluidos.
+  q_en: Do you charge a monthly fee for the website?
+  a_en: No. The website is a one-time payment, from $280. Hosting is separate from $25 a month or $145 a year, and the Premium plan already includes 12 months.
+projects:
+- caibo-construction
+- pina-water-system
+areas:
+- Jacksonville
+- Jacksonville Beach
+- Orange Park
+- Fleming Island
+- St. Johns
+- Fernandina Beach
+- Duval County
+city: true
+es:
+  name: Jacksonville
+  points:
+  - icon: fa-solid fa-location-dot
+    title: TU ZONA EN GOOGLE
+    desc: Barrios y zonas de servicio en tu página, conectada a Google Maps, para que te encuentren cerca.
+  - icon: fa-solid fa-language
+    title: DOS MERCADOS
+    desc: Inglés para la mayoría de la ciudad y español para la comunidad latina que crece cada año.
+  - icon: fa-solid fa-screwdriver-wrench
+    title: OFICIOS Y SERVICIOS
+    desc: Construcción, limpieza, techos, jardinería, mudanzas y talleres. Páginas que traen pedidos de estimado.
+en:
+  name: Jacksonville
+  points:
+  - icon: fa-solid fa-location-dot
+    title: YOUR AREA ON GOOGLE
+    desc: Neighborhoods and service areas on your site, connected to Google Maps, so nearby customers find you.
+  - icon: fa-solid fa-language
+    title: TWO MARKETS
+    desc: English for most of the city and Spanish for the Latino community that grows every year.
+  - icon: fa-solid fa-screwdriver-wrench
+    title: TRADES AND SERVICES
+    desc: Construction, cleaning, roofing, landscaping, moving and auto shops. Sites that bring estimate requests.
+local:
+  es:
+    title: Jacksonville, una ciudad enorme donde hay que saber dónde estás
+    paras:
+    - 'Jacksonville es la ciudad más poblada de Florida y una de las más extensas del país. Su economía se mueve con el puerto JAXPORT, la logística, la banca, los hospitales y las bases navales de Mayport y NAS Jacksonville. Alrededor de todo eso hay miles de negocios pequeños: contratistas, techadores, compañías de limpieza, jardinería, mudanzas, talleres, restaurantes y salones. La comunidad latina, con mucha presencia puertorriqueña, mexicana y cubana, crece año tras año, sobre todo en el Southside, Arlington y el Westside.'
+    - 'Como la ciudad es tan grande, el cliente casi siempre busca "cerca de mí" o por zona. Si tu página no dice dónde trabajas, Google no sabe a quién mostrarte. Por eso cada página que hacemos aquí incluye tus zonas de servicio, tu horario, fotos reales de tu trabajo y botones para llamar o escribir. La mayoría de tus clientes busca en inglés, así que la página va en inglés, y la versión en español te da una ventaja con la comunidad latina, que en Jacksonville tiene pocas opciones en su idioma.'
+    - Trabajamos 100% en línea, en español o en inglés. Nos mandas tu información y en 24 horas tienes la página lista para revisar. Pagas una sola vez, sin mensualidades por la página.
+  en:
+    title: Jacksonville, a huge city where location is everything
+    paras:
+    - 'Jacksonville is the most populous city in Florida and one of the largest by area in the country. Its economy runs on JAXPORT, logistics, banking, hospitals and the Mayport and NAS Jacksonville naval bases. Around all of that are thousands of small businesses: contractors, roofers, cleaning companies, landscapers, movers, auto shops, restaurants and salons. The Latino community, with a strong Puerto Rican, Mexican and Cuban presence, grows every year, especially in the Southside, Arlington and the Westside.'
+    - 'Because the city is so big, customers almost always search "near me" or by area. If your site does not say where you work, Google does not know who to show you to. That is why every site we build here includes your service areas, your hours, real photos of your work and buttons to call or message. Most of your customers search in English, so the site is in English, and the Spanish version gives you an edge with the Latino community, which has few options in its language in Jacksonville.'
+    - We work 100% online, in Spanish or English. You send us your information and in 24 hours your site is ready to review. You pay once, with no monthly fee for the website.

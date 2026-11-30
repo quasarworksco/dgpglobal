@@ -1,0 +1,94 @@
+crumb_es: Diseño web en San Antonio
+crumb_en: Web design in San Antonio
+service:
+  name_es: Diseño web en San Antonio
+  name_en: Web design in San Antonio
+  type: Web design
+hero:
+  bg_word: SATX
+  eyebrow_es: Diseño web · San Antonio
+  eyebrow_en: Web design · San Antonio
+  title_es: PÁGINAS WEB EN<span class="accent">SAN ANTONIO</span>
+  title_en: WEB DESIGN IN<span class="accent">SAN ANTONIO</span>
+  sub_es: En San Antonio la mayoría de la gente es latina. Hacemos páginas web bilingües para negocios de San Antonio y alrededores, listas en 24 horas y con pago único.
+  sub_en: Most people in San Antonio are Latino. We build bilingual websites for businesses in San Antonio and nearby, ready in 24 hours with a one-time payment.
+  chips:
+  - icon: fa-solid fa-bolt
+    es: Lista en 24 horas
+    en: Ready in 24 hours
+  - icon: fa-solid fa-language
+    es: Español e inglés
+    en: Spanish & English
+  - icon: fa-solid fa-receipt
+    es: Pago único
+    en: One-time payment
+faq:
+- q_es: ¿Trabajan con negocios de Texas si están en Florida?
+  a_es: Sí. Trabajamos 100% en línea con negocios de todo Estados Unidos y tenemos clientes en Texas. Nos reunimos por videollamada o WhatsApp.
+  q_en: Do you work with Texas businesses if you are in Florida?
+  a_en: Yes. We work 100% online with businesses across the US and we have clients in Texas. We meet by video call or WhatsApp.
+- q_es: ¿Trabajan en el horario de San Antonio?
+  a_es: Sí. San Antonio está una hora detrás de Florida, así que coordinamos las llamadas en un horario cómodo para ti.
+  q_en: Do you work on San Antonio time?
+  a_en: Yes. San Antonio is one hour behind Florida, so we schedule calls at a time that works for you.
+- q_es: Tengo un restaurante o un food truck. ¿Pueden poner mi menú en la página?
+  a_es: Sí, en texto y no en PDF, para que se lea bien en el celular y Google lo entienda. Agregamos un botón para pedir por WhatsApp o llamar, y tu ubicación o la ruta de la semana.
+  q_en: I have a restaurant or a food truck. Can you put my menu on the site?
+  a_en: Yes, as text and not a PDF, so it reads well on phones and Google understands it. We add a button to order on WhatsApp or call, and your location or weekly route.
+- q_es: ¿Cuánto tarda mi página web?
+  a_es: La tenemos lista para revisar en 24 horas desde que recibimos tu información. Tú la revisas, hacemos tus cambios y la publicamos.
+  q_en: How long does my website take?
+  a_en: It is ready to review 24 hours after we receive your information. You review it, we make your changes and we publish it.
+- q_es: ¿Me cobran una mensualidad por la página?
+  a_es: No. La página es de pago único, desde $280. El hosting va aparte desde $25 al mes o $145 al año, y el plan Premium ya trae 12 meses incluidos.
+  q_en: Do you charge a monthly fee for the website?
+  a_en: No. The website is a one-time payment, from $280. Hosting is separate from $25 a month or $145 a year, and the Premium plan already includes 12 months.
+projects:
+- all-in-one-professional-services
+- tecmeca
+areas:
+- San Antonio
+- New Braunfels
+- Schertz
+- Converse
+- Leon Valley
+- Boerne
+- Bexar County
+city: true
+es:
+  name: San Antonio
+  points:
+  - icon: fa-solid fa-language
+    title: BILINGÜE DE VERDAD
+    desc: Una ciudad que vive en los dos idiomas necesita una página que también lo haga.
+  - icon: fa-solid fa-utensils
+    title: COMIDA Y SERVICIOS
+    desc: Restaurantes, taquerías, food trucks, talleres, contratistas y salones. Páginas que traen clientes del barrio.
+  - icon: fa-brands fa-whatsapp
+    title: CONTACTO DIRECTO
+    desc: Botones para llamar y escribir por WhatsApp, visibles desde que abre la página.
+en:
+  name: San Antonio
+  points:
+  - icon: fa-solid fa-language
+    title: TRULY BILINGUAL
+    desc: A city that lives in two languages needs a website that does too.
+  - icon: fa-solid fa-utensils
+    title: FOOD AND SERVICES
+    desc: Restaurants, taquerías, food trucks, auto shops, contractors and salons. Sites that bring in local customers.
+  - icon: fa-brands fa-whatsapp
+    title: DIRECT CONTACT
+    desc: Call and WhatsApp buttons, visible as soon as the page opens.
+local:
+  es:
+    title: San Antonio, una ciudad latina que busca en dos idiomas
+    paras:
+    - 'San Antonio es una de las grandes ciudades de Estados Unidos donde la mayoría de la población es latina, con raíces mexicanas muy profundas. Se nota en todo: en las taquerías y panaderías del West Side, en los food trucks, en los talleres y contratistas que trabajan por toda la ciudad, en los salones de belleza y en las tiendas del barrio. También es una ciudad militar, con Joint Base San Antonio, y un centro médico enorme en el norte, lo que trae familias nuevas cada año que buscan servicios desde cero.'
+    - 'El cliente de San Antonio se mueve entre el inglés y el español, a veces en la misma frase. Busca en el celular "near me" y en español, y elige al negocio que le da confianza rápido: fotos reales, reseñas, horario claro y un botón para llamar. Por eso tu página debe estar en los dos idiomas, cargar rápido y mostrar tu zona, ya sea el Downtown, Stone Oak, el South Side o New Braunfels. Con eso Google entiende a quién mostrarte.'
+    - Trabajamos contigo por videollamada o WhatsApp, en el horario de Texas. Nos mandas tu información y en 24 horas tienes la página lista para revisar. Pagas una sola vez, sin mensualidades por la página.
+  en:
+    title: San Antonio, a Latino city that searches in two languages
+    paras:
+    - 'San Antonio is one of the major US cities where most of the population is Latino, with deep Mexican roots. You see it everywhere: in the taquerías and bakeries of the West Side, the food trucks, the auto shops and contractors working across the city, the beauty salons and neighborhood stores. It is also a military city, home to Joint Base San Antonio, and a huge medical center up north, which brings new families every year who are looking for services from scratch.'
+    - 'San Antonio customers move between English and Spanish, sometimes in the same sentence. They search on their phones, "near me" and in Spanish, and choose the business that earns their trust fast: real photos, reviews, clear hours and a call button. That is why your site should be in both languages, load fast and show your area, whether Downtown, Stone Oak, the South Side or New Braunfels. That way Google understands who to show you to.'
+    - We work with you by video call or WhatsApp, on Texas time. You send us your information and in 24 hours your site is ready to review. You pay once, with no monthly fee for the website.

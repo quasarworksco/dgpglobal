@@ -42,7 +42,7 @@ Some agencies include these for a period of time and others charge for them mont
 
 ## 5. One-time payment or monthly plan
 
-There are two models: you pay once for the design, or you pay a monthly fee that bundles everything. Neither is bad, but run the numbers over 2 or 3 years to compare them fairly.
+There are two models: you pay once for the design, or you pay a monthly fee that bundles everything. Neither is bad, but run the numbers over 2 or 3 years to compare them fairly. Read [monthly vs one-time payment: the 3-year math](/en/guides/monthly-vs-one-time-website-cost/).
 
 ## How to choose without overpaying
 

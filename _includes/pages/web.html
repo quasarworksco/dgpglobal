@@ -2,6 +2,36 @@
 
 {% include web-plans.html crm=true %}
 
+<!-- SIN MENSUALIDADES -->
+<div class="section" id="sin-mensualidades">
+  <div class="reveal">
+    {% if page.lang == 'es' %}<div class="sec-eyebrow" data-es>Pago único</div>{% endif %}{% if page.lang == 'en' %}<div class="sec-eyebrow" data-en>One-time payment</div>{% endif %}
+    <h2 class="sec-title">{% if page.lang == 'es' %}<span data-es>SIN MENSUALIDADES <span class="accent">QUE NO SE ACABAN</span></span>{% endif %}{% if page.lang == 'en' %}<span data-en>NO MONTHLY FEES <span class="accent">THAT NEVER END</span></span>{% endif %}</h2>
+    {% if page.lang == 'es' %}<p class="sec-sub" data-es>Una web de $29.99 al mes parece barata, pero en 3 años son $1,080 y sigue corriendo. Con nosotros pagas la página una vez y después solo el hosting.</p>{% endif %}
+    {% if page.lang == 'en' %}<p class="sec-sub" data-en>A $29.99/month website looks cheap, but in 3 years it adds up to $1,080 and keeps going. With us you pay for the website once, then only hosting.</p>{% endif %}
+  </div>
+  <div class="feat-grid">
+    <div class="feat-card reveal" style="transition-delay:0.00s">
+      <div class="feat-card-icon"><i class="fa-solid fa-rotate"></i></div>
+      {% if page.lang == 'es' %}<div class="feat-card-title" data-es>PLAN MENSUAL DE $29.99</div>{% endif %}{% if page.lang == 'en' %}<div class="feat-card-title" data-en>$29.99 MONTHLY PLAN</div>{% endif %}
+      {% if page.lang == 'es' %}<p class="feat-card-desc" data-es><b>$1,080 en 3 años</b>, y si dejas de pagar, en muchos casos la página se apaga.</p>{% endif %}
+      {% if page.lang == 'en' %}<p class="feat-card-desc" data-en><b>$1,080 over 3 years</b>, and if you stop paying, in many cases the site goes offline.</p>{% endif %}
+    </div>
+    <div class="feat-card reveal" style="transition-delay:0.06s">
+      <div class="feat-card-icon"><i class="fa-solid fa-receipt"></i></div>
+      {% if page.lang == 'es' %}<div class="feat-card-title" data-es>PLAN ESTÁNDAR DGP</div>{% endif %}{% if page.lang == 'en' %}<div class="feat-card-title" data-en>DGP STANDARD PLAN</div>{% endif %}
+      {% if page.lang == 'es' %}<p class="feat-card-desc" data-es><b>$890 en 3 años</b>: $455 una sola vez por hasta 5 páginas, más hosting de $145 al año.</p>{% endif %}
+      {% if page.lang == 'en' %}<p class="feat-card-desc" data-en><b>$890 over 3 years</b>: $455 once for up to 5 pages, plus $145/year hosting.</p>{% endif %}
+    </div>
+    <div class="feat-card reveal" style="transition-delay:0.12s">
+      <div class="feat-card-icon"><i class="fa-solid fa-calculator"></i></div>
+      {% if page.lang == 'es' %}<div class="feat-card-title" data-es>HAZ LA CUENTA</div>{% endif %}{% if page.lang == 'en' %}<div class="feat-card-title" data-en>RUN THE NUMBERS</div>{% endif %}
+      {% if page.lang == 'es' %}<p class="feat-card-desc" data-es>Comparamos los planes de $29.99, $59.99 y $99.99 al mes con el pago único. <a href="{{ site.data.routes.guide_monthly_vs_onetime.es }}">Lee la comparación completa</a>.</p>{% endif %}
+      {% if page.lang == 'en' %}<p class="feat-card-desc" data-en>We compare $29.99, $59.99 and $99.99 monthly plans with a one-time payment. <a href="{{ site.data.routes.guide_monthly_vs_onetime.en }}">Read the full comparison</a>.</p>{% endif %}
+    </div>
+  </div>
+</div>
+
 <!-- QUÉ INCLUYE -->
 <div class="section">
   <div class="reveal">

@@ -42,7 +42,7 @@ Algunas agencias lo incluyen por un tiempo y otras lo cobran aparte cada mes. Es
 
 ## 5. Pago único o mensualidad
 
-Hay dos modelos: pagas una sola vez por el diseño, o pagas una cuota mensual que incluye todo. Ninguno es malo, pero haz la cuenta a 2 o 3 años para compararlos de verdad.
+Hay dos modelos: pagas una sola vez por el diseño, o pagas una cuota mensual que incluye todo. Ninguno es malo, pero haz la cuenta a 2 o 3 años para compararlos de verdad. Lee [pago mensual o pago único: la cuenta a 3 años](/guias/pagina-web-pago-mensual-o-pago-unico/).
 
 ## Cómo elegir sin pagar de más
 
