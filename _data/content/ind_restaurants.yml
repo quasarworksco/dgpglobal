@@ -1,0 +1,89 @@
+crumb_es: Restaurantes
+crumb_en: Restaurants
+service:
+  name_es: Diseño web para restaurantes
+  name_en: Web design for restaurants
+  type: Web design
+hero:
+  bg_word: FOOD
+  eyebrow_es: Diseño web para restaurantes
+  eyebrow_en: Web design for restaurants
+  title_es: PÁGINAS WEB PARA<span class="accent">RESTAURANTES</span>
+  title_en: WEBSITES FOR<span class="accent">RESTAURANTS</span>
+  sub_es: La gente decide dónde comer en el celular, en menos de un minuto. Te hacemos una página con tu menú, pedidos por WhatsApp, ubicación y horario, en español e inglés, para que te elijan a ti.
+  sub_en: People decide where to eat on their phone in under a minute. We build a site with your menu, WhatsApp ordering, location and hours, in Spanish and English, so they choose you.
+  chips:
+  - icon: fa-solid fa-bolt
+    es: Entrega desde 24–48h
+    en: Delivery from 24–48h
+  - icon: fa-solid fa-mobile-screen
+    es: Pensada para celular
+    en: Built for mobile
+  - icon: fa-solid fa-language
+    es: Español e inglés
+    en: Spanish & English
+faq:
+- q_es: ¿Puedo cambiar el menú y los precios después?
+  a_es: Sí. El menú va en texto, no en PDF, así que actualizarlo es rápido. Nos mandas los cambios por WhatsApp y los publicamos, o te dejamos un panel sencillo si cambias precios seguido.
+  q_en: Can I change the menu and prices later?
+  a_en: Yes. The menu is text, not a PDF, so updating it is quick. Send us the changes on WhatsApp and we publish them, or we set you up with a simple panel if your prices change often.
+- q_es: ¿Los clientes pueden pedir desde la página?
+  a_es: Sí. Ponemos un botón para pedir por WhatsApp con el mensaje listo, otro para llamar y enlaces a tus plataformas de delivery. Si quieres, también reservas en línea.
+  q_en: Can customers order from the site?
+  a_en: Yes. We add a WhatsApp order button with the message ready, a call button and links to your delivery platforms. Online reservations too, if you want them.
+- q_es: Tengo un food truck, ¿me sirve una página web?
+  a_es: Sí. Mostramos tu menú, dónde vas a estar cada día de la semana y cómo contratarte para eventos. Es la forma más fácil de que te encuentren cuando cambias de lugar.
+  q_en: I run a food truck. Is a website worth it?
+  a_en: Yes. We show your menu, where you will be each day of the week and how to book you for events. It is the easiest way for people to find you when you move around.
+- q_es: ¿Cuánto cuesta la página de un restaurante?
+  a_es: Una landing page con menú, ubicación y pedidos por WhatsApp cuesta desde $280, pago único. Con varias páginas (menú, catering, eventos, galería) el Plan Estándar cuesta desde $455.
+  q_en: How much does a restaurant website cost?
+  a_en: A landing page with your menu, location and WhatsApp ordering starts at $280, one-time. With several pages (menu, catering, events, gallery) the Standard Plan starts at $455.
+projects: []
+icon: fa-solid fa-utensils
+es:
+  name: Restaurantes
+  needs:
+  - icon: fa-solid fa-book-open
+    title: MENÚ QUE SE LEE
+    desc: Tu menú en texto, con precios y platos destacados. Se lee bien en el celular y Google lo entiende.
+  - icon: fa-brands fa-whatsapp
+    title: PEDIDOS EN UN TOQUE
+    desc: Botón para pedir por WhatsApp con el mensaje listo, llamada directa y enlaces a delivery.
+  - icon: fa-solid fa-location-dot
+    title: CÓMO LLEGAR
+    desc: Dirección con mapa, horario completo y estacionamiento. Si eres food truck, tu ruta de la semana.
+  - icon: fa-solid fa-images
+    title: FOTOS QUE DAN HAMBRE
+    desc: Fotos reales de tus platos y tu local, optimizadas para que la página cargue rápido.
+  includes:
+  - Menú en texto con precios, categorías y platos populares
+  - Botones de WhatsApp, llamada y plataformas de delivery
+  - Ubicación con mapa, horario y estacionamiento
+  - Galería de platos y del local
+  - Sección de catering, eventos o especiales de la semana
+  - Versión en español e inglés
+  plan: 'Una landing page es suficiente para la mayoría de los restaurantes: menú, ubicación, fotos y botón de pedido. Si haces catering o eventos, el Plan Estándar (hasta 5 páginas) les da su propia página.'
+en:
+  name: Restaurants
+  needs:
+  - icon: fa-solid fa-book-open
+    title: A READABLE MENU
+    desc: Your menu as text, with prices and featured dishes. It reads well on phones and Google understands it.
+  - icon: fa-brands fa-whatsapp
+    title: ONE-TAP ORDERS
+    desc: A WhatsApp order button with the message ready, direct calls and delivery links.
+  - icon: fa-solid fa-location-dot
+    title: HOW TO GET THERE
+    desc: Address with a map, full hours and parking. For food trucks, your weekly route.
+  - icon: fa-solid fa-images
+    title: MOUTHWATERING PHOTOS
+    desc: Real photos of your dishes and your place, optimized so the page loads fast.
+  includes:
+  - Text menu with prices, categories and popular dishes
+  - WhatsApp, call and delivery platform buttons
+  - Location with a map, hours and parking
+  - Gallery of dishes and the place
+  - Catering, events or weekly specials section
+  - Spanish and English versions
+  plan: 'A landing page is enough for most restaurants: menu, location, photos and an order button. If you do catering or events, the Standard Plan (up to 5 pages) gives them their own page.'

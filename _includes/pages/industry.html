@@ -41,7 +41,7 @@
 </div>
 
 <!-- PROYECTOS DE ESTA INDUSTRIA -->
-<div class="section">
+{% if d.projects.size > 0 %}<div class="section">
   <div class="reveal">
     <div class="sec-eyebrow">{% if page.lang == 'en' %}Real work{% else %}Trabajo real{% endif %}</div>
     <h2 class="sec-title">{% if page.lang == 'en' %}SITES WE BUILT IN <span class="accent">THIS INDUSTRY</span>{% else %}SITIOS QUE HICIMOS EN <span class="accent">ESTA INDUSTRIA</span>{% endif %}</h2>
@@ -52,7 +52,7 @@
   <div class="center-cta reveal">
     <a href="{{ site.data.routes.portfolio[page.lang] }}" class="btn-main">{% if page.lang == 'en' %}SEE FULL PORTFOLIO{% else %}VER TODO EL PORTAFOLIO{% endif %}<span class="arr"><i class="fa-solid fa-arrow-right"></i></span></a>
   </div>
-</div>
+</div>{% endif %}
 
 {% include combo-links.html %}
 

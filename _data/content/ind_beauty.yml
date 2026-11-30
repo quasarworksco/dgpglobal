@@ -1,0 +1,85 @@
+crumb_es: Salones de belleza y barberías
+crumb_en: Beauty salons and barbershops
+service:
+  name_es: Diseño web para salones de belleza y barberías
+  name_en: Web design for beauty salons and barbershops
+  type: Web design
+hero:
+  bg_word: STYLE
+  eyebrow_es: Diseño web para salones y barberías
+  eyebrow_en: Web design for salons and barbers
+  title_es: PÁGINAS WEB PARA<span class="accent">SALONES Y BARBERÍAS</span>
+  title_en: WEBSITES FOR<span class="accent">SALONS AND BARBERS</span>
+  sub_es: Tus clientas y clientes eligen por las fotos y las reseñas. Te hacemos una página que muestra tu trabajo, tus servicios y precios, y que llena tu agenda con citas por WhatsApp.
+  sub_en: Clients choose by photos and reviews. We build a site that shows your work, your services and prices, and fills your calendar with WhatsApp bookings.
+  chips:
+  - icon: fa-solid fa-bolt
+    es: Entrega desde 24–48h
+    en: Delivery from 24–48h
+  - icon: fa-solid fa-mobile-screen
+    es: Pensada para celular
+    en: Built for mobile
+  - icon: fa-solid fa-language
+    es: Español e inglés
+    en: Spanish & English
+faq:
+- q_es: ¿Mis clientes pueden agendar cita desde la página?
+  a_es: Sí. Lo más simple es un botón de WhatsApp con el servicio ya escrito. Si quieres que reserven solos un día y una hora, conectamos un sistema de reservas en línea.
+  q_en: Can my clients book an appointment from the site?
+  a_en: Yes. The simplest option is a WhatsApp button with the service already written. If you want them to book a day and time on their own, we connect an online booking system.
+- q_es: Ya tengo Instagram con mis trabajos, ¿para qué quiero una página?
+  a_es: Instagram es tu vitrina, pero no te pone en Google ni muestra tus precios y tu dirección de forma clara. La página junta todo, te hace aparecer en "salón cerca de mí" y puede mostrar tus últimas fotos de Instagram.
+  q_en: I already have Instagram with my work. Why do I need a website?
+  a_en: Instagram is your showcase, but it does not put you on Google or show your prices and address clearly. A website brings it all together, gets you into "salon near me" searches and can show your latest Instagram photos.
+- q_es: Trabajo sola o rento una silla, ¿me sirve?
+  a_es: Claro. Una landing page con tus servicios, precios, fotos y un botón para agendar es perfecta para profesionales independientes, y cuesta desde $280, pago único.
+  q_en: I work alone or rent a chair. Is it worth it?
+  a_en: Absolutely. A landing page with your services, prices, photos and a booking button is perfect for independent professionals, and starts at $280, one-time.
+projects: []
+icon: fa-solid fa-scissors
+es:
+  name: Salones de belleza y barberías
+  needs:
+  - icon: fa-solid fa-images
+    title: TU TRABAJO A LA VISTA
+    desc: Galería de cortes, color, uñas, cejas o maquillaje. Es lo que convence a una clienta nueva.
+  - icon: fa-solid fa-calendar-check
+    title: CITAS SIN LLAMADAS
+    desc: Botón para agendar por WhatsApp o reservas en línea, para que no pierdas citas mientras atiendes.
+  - icon: fa-solid fa-tags
+    title: SERVICIOS Y PRECIOS
+    desc: Lista clara de servicios con precio o "desde", para que el cliente llegue sabiendo cuánto va a pagar.
+  - icon: fa-solid fa-star
+    title: RESEÑAS
+    desc: Tus mejores reseñas de Google a la vista, para que quien te descubre confíe a la primera.
+  includes:
+  - Galería de trabajos y del local
+  - Servicios con precios o precio desde
+  - Botón de WhatsApp para agendar o reservas en línea
+  - Ubicación con mapa y horario
+  - Reseñas de Google y enlace a tu Instagram
+  - Versión en español e inglés
+  plan: 'Para la mayoría de los salones y barberías, una landing page es suficiente: galería, servicios, precios y botón para agendar. Si tienes varios profesionales o sedes, el Plan Estándar (hasta 5 páginas) les da espacio a cada uno.'
+en:
+  name: Beauty salons and barbershops
+  needs:
+  - icon: fa-solid fa-images
+    title: YOUR WORK FRONT AND CENTER
+    desc: A gallery of cuts, color, nails, brows or makeup. It is what convinces a new client.
+  - icon: fa-solid fa-calendar-check
+    title: BOOKINGS WITHOUT CALLS
+    desc: A WhatsApp booking button or online reservations, so you do not miss appointments while you work.
+  - icon: fa-solid fa-tags
+    title: SERVICES AND PRICES
+    desc: A clear list of services with prices or "from" prices, so clients arrive knowing what they will pay.
+  - icon: fa-solid fa-star
+    title: REVIEWS
+    desc: Your best Google reviews in view, so people who discover you trust you right away.
+  includes:
+  - Gallery of your work and the place
+  - Services with prices or starting prices
+  - WhatsApp booking button or online reservations
+  - Location with a map and hours
+  - Google reviews and a link to your Instagram
+  - Spanish and English versions
+  plan: 'For most salons and barbershops a landing page is enough: gallery, services, prices and a booking button. If you have several stylists or locations, the Standard Plan (up to 5 pages) gives each one room.'

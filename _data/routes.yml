@@ -26,6 +26,8 @@ ind_retail: {es: "/diseno-web/tiendas-online/", en: "/en/web-design/online-store
 ind_professional: {es: "/diseno-web/servicios-profesionales/", en: "/en/web-design/professional-services/", industry: true}
 ind_training: {es: "/diseno-web/escuelas-y-cursos/", en: "/en/web-design/schools-and-training/", industry: true}
 ind_auto: {es: "/diseno-web/talleres-mecanicos/", en: "/en/web-design/auto-repair-shops/", industry: true}
+ind_restaurants: {es: "/diseno-web/restaurantes/", en: "/en/web-design/restaurants/", industry: true}
+ind_beauty: {es: "/diseno-web/salones-de-belleza-y-barberias/", en: "/en/web-design/beauty-salons-and-barbershops/", industry: true}
 # Guides (blog)
 guides: {es: "/guias/", en: "/en/guides/"}
 guide_cleaning_site: {es: "/guias/pagina-web-compania-de-limpieza/", en: "/en/guides/cleaning-company-website-checklist/", guide: true}
@@ -69,9 +71,9 @@ city_doral: {es: "/diseno-web/doral/", en: "/en/web-design/doral/", city: true, 
 city_jacksonville: {es: "/diseno-web/jacksonville/", en: "/en/web-design/jacksonville/", city: true, nofooter: true}
 city_sanantonio: {es: "/diseno-web/san-antonio/", en: "/en/web-design/san-antonio/", city: true, nofooter: true}
 # Industria + ciudad
-combo_rest_miami: {es: "/diseno-web/restaurantes-miami/", en: "/en/web-design/restaurants-miami/", combo: true, cityref: city_miami}
-combo_rest_orlando: {es: "/diseno-web/restaurantes-orlando/", en: "/en/web-design/restaurants-orlando/", combo: true, cityref: city_orlando}
-combo_rest_houston: {es: "/diseno-web/restaurantes-houston/", en: "/en/web-design/restaurants-houston/", combo: true, cityref: city_houston}
+combo_rest_miami: {es: "/diseno-web/restaurantes-miami/", en: "/en/web-design/restaurants-miami/", combo: true, cityref: city_miami, indref: ind_restaurants}
+combo_rest_orlando: {es: "/diseno-web/restaurantes-orlando/", en: "/en/web-design/restaurants-orlando/", combo: true, cityref: city_orlando, indref: ind_restaurants}
+combo_rest_houston: {es: "/diseno-web/restaurantes-houston/", en: "/en/web-design/restaurants-houston/", combo: true, cityref: city_houston, indref: ind_restaurants}
 combo_cons_miami: {es: "/diseno-web/construccion-miami/", en: "/en/web-design/contractors-miami/", combo: true, cityref: city_miami, indref: ind_construction}
 combo_cons_fortmyers: {es: "/diseno-web/construccion-fort-myers/", en: "/en/web-design/contractors-fort-myers/", combo: true, cityref: city_fortmyers, indref: ind_construction}
 combo_cons_houston: {es: "/diseno-web/construccion-houston/", en: "/en/web-design/contractors-houston/", combo: true, cityref: city_houston, indref: ind_construction}
